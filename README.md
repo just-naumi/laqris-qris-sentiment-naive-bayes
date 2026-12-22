@@ -43,7 +43,7 @@ laqris-qris-sentiment-naive-bayes/
 ├── dataset/
 │   ├── data_latih_80persen.csv                 # 3.426 sampel data latih (1.142 per kelas)
 │   └── data_uji_komentar_pendek_20persen.csv   # 858 sampel data uji komentar pendek (286 per kelas)
-├── assets/
+├── assets/                                     # 7 grafik PNG asli hasil plt.savefig() langsung dari notebook
 │   ├── distribusi_dataset_80_20.png            # Visualisasi pembagian dataset 80:20
 │   ├── likelihood_kata_kunci.png               # Visualisasi likelihood P(w|C) kata kunci dominan
 │   ├── confusion_matrix_bow.png                # Confusion Matrix BoW + Multinomial NB
@@ -129,6 +129,8 @@ Vectorizer hanya di-*fit* pada data latih untuk mencegah *data leakage*, menghas
 ---
 
 ## Hasil Pengujian & Perbandingan
+
+> **Catatan Autentisitas Grafik:** Seluruh 7 gambar grafik pada `README.md` ini dan di folder `assets/` merupakan **output asli yang dihasilkan langsung oleh `klasifikasi_sentimen_qris_naive_bayes.ipynb`** (`plt.savefig(...)`, tanpa editan eksternal). Ketika notebook dijalankan ulang (*Run All*), seluruh grafik akan ter-generate ulang secara identik.
 
 ### Skenario 1 — Bag of Words (BoW) + Multinomial Naïve Bayes
 - **Accuracy:** **`81,12%`** (`696` benar, `162` salah dari `858` data uji)
@@ -220,7 +222,7 @@ cd laqris-qris-sentiment-naive-bayes
 pip install -r requirements.txt
 jupyter notebook klasifikasi_sentimen_qris_naive_bayes.ipynb
 ```
-Setelah terbuka, klik **Run All** — notebook akan otomatis membaca dataset dari folder `dataset/` dan menampilkan seluruh tabel, grafik, metrik evaluasi, serta simulasi reputasi *merchant*.
+Setelah terbuka, klik **Run All** — notebook akan otomatis membaca dataset dari folder `dataset/`, menampilkan seluruh tabel & grafik inline, serta menyimpan ulang ke-7 grafik PNG ke dalam folder `assets/`.
 
 ### B. Menjalankan di Google Colab
 1. Upload `klasifikasi_sentimen_qris_naive_bayes.ipynb` ke Google Colab.
