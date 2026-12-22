@@ -44,13 +44,13 @@ laqris-qris-sentiment-naive-bayes/
 │   ├── data_latih_80persen.csv                 # 3.426 sampel data latih (1.142 per kelas)
 │   └── data_uji_komentar_pendek_20persen.csv   # 858 sampel data uji komentar pendek (286 per kelas)
 ├── assets/                                     # 7 grafik PNG asli hasil plt.savefig() langsung dari notebook
-│   ├── distribusi_dataset_80_20.png            # Visualisasi pembagian dataset 80:20
-│   ├── likelihood_kata_kunci.png               # Visualisasi likelihood P(w|C) kata kunci dominan
-│   ├── confusion_matrix_bow.png                # Confusion Matrix BoW + Multinomial NB
-│   ├── confusion_matrix_tfidf.png              # Confusion Matrix TF-IDF + Multinomial NB
-│   ├── perbandingan_bow_tfidf_cv.png           # Perbandingan metrik uji vs 5-Fold CV
-│   ├── recall_per_kelas.png                    # Perbandingan recall per kelas BoW vs TF-IDF
-│   └── simulasi_reputasi_merchant.png          # Grafik simulasi Indeks Sentimen Reputasi LaQris
+│   ├── distribusi_dataset_80_20_ipynb.png            # Visualisasi pembagian dataset 80:20
+│   ├── likelihood_kata_kunci_ipynb.png               # Visualisasi likelihood P(w|C) kata kunci dominan
+│   ├── confusion_matrix_bow_ipynb.png                # Confusion Matrix BoW + Multinomial NB
+│   ├── confusion_matrix_tfidf_ipynb.png              # Confusion Matrix TF-IDF + Multinomial NB
+│   ├── perbandingan_bow_tfidf_cv_ipynb.png           # Perbandingan metrik uji vs 5-Fold CV
+│   ├── recall_per_kelas_ipynb.png                    # Perbandingan recall per kelas BoW vs TF-IDF
+│   └── simulasi_reputasi_merchant_ipynb.png          # Grafik simulasi Indeks Sentimen Reputasi LaQris
 ├── klasifikasi_sentimen_qris_naive_bayes.ipynb # Notebook utama (sudah disertai output eksekusi)
 ├── requirements.txt                            # Daftar dependensi Python
 ├── .gitignore
@@ -73,7 +73,7 @@ Dataset merupakan **dataset sintetis** *feedback* pengguna QRIS statis berjumlah
 - **Data Latih (`dataset/data_latih_80persen.csv`):** 3.426 sampel berupa kalimat detail yang memuat skenario transaksi, nama *merchant*, dan aplikasi pembayaran.
 - **Data Uji (`dataset/data_uji_komentar_pendek_20persen.csv`):** 858 sampel komentar pendek bervariasi (`SHORT-POS`, `SHORT-NEU`, `SHORT-NEG`). Perbedaan gaya bahasa ini sengaja dirancang untuk menguji **kemampuan generalisasi model** dan mencegah *overfitting*.
 
-![Distribusi Dataset Seimbang 80:20](assets/distribusi_dataset_80_20.png)
+![Distribusi Dataset Seimbang 80:20](assets/distribusi_dataset_80_20_ipynb.png)
 
 ---
 
@@ -115,7 +115,7 @@ Vectorizer hanya di-*fit* pada data latih untuk mencegah *data leakage*, menghas
   - `NEUTRAL`: $24.400 + 542 = 24.942$
   - `POSITIVE`: $25.000 + 542 = 25.542$
 
-![Likelihood P(w|C) Kata Kunci Dominan](assets/likelihood_kata_kunci.png)
+![Likelihood P(w|C) Kata Kunci Dominan](assets/likelihood_kata_kunci_ipynb.png)
 
 **Contoh *Trace* Perhitungan Teorema Bayes (`SHORT-NEG-142`):**
 > `clean_text`: `"mencurigakan scan qris toko berkah malah mengarah wallet pribadi"` (Label Aktual: **`NEGATIVE`**)
@@ -142,7 +142,7 @@ Vectorizer hanya di-*fit* pada data latih untuk mencegah *data leakage*, menghas
 | `NEUTRAL` | 215 | 16 | 71 | 556 | 0,9307 | 0,7517 | 0,8317 | 286 |
 | `NEGATIVE` | 265 | 89 | 21 | 483 | 0,7486 | 0,9266 | 0,8281 | 286 |
 
-![Confusion Matrix BoW + Multinomial NB](assets/confusion_matrix_bow.png)
+![Confusion Matrix BoW + Multinomial NB](assets/confusion_matrix_bow_ipynb.png)
 
 ### Skenario 2 — TF-IDF + Multinomial Naïve Bayes
 - **Accuracy:** **`82,05%`** (`704` benar, `154` salah dari `858` data uji — **`+8` prediksi benar dibanding BoW**)
@@ -154,7 +154,7 @@ Vectorizer hanya di-*fit* pada data latih untuk mencegah *data leakage*, menghas
 | `NEUTRAL` | 212 | 10 | 74 | 562 | 0,9550 | 0,7413 | 0,8346 | 286 |
 | `NEGATIVE` | 260 | 79 | 26 | 493 | 0,7670 | 0,9091 | 0,8320 | 286 |
 
-![Confusion Matrix TF-IDF + Multinomial NB](assets/confusion_matrix_tfidf.png)
+![Confusion Matrix TF-IDF + Multinomial NB](assets/confusion_matrix_tfidf_ipynb.png)
 
 ### Ringkasan Perbandingan BoW vs TF-IDF & 5-Fold Cross Validation
 
@@ -166,9 +166,9 @@ Vectorizer hanya di-*fit* pada data latih untuk mencegah *data leakage*, menghas
 | **Macro F1-Score (Data Uji)** | `0,8109` | **`0,8208`** |
 | **Macro F1 5-Fold CV (Data Latih)** | `1,0000` | `1,0000` |
 
-![Perbandingan Kinerja BoW vs TF-IDF dan 5-Fold CV](assets/perbandingan_bow_tfidf_cv.png)
+![Perbandingan Kinerja BoW vs TF-IDF dan 5-Fold CV](assets/perbandingan_bow_tfidf_cv_ipynb.png)
 
-![Perbandingan Recall per Kelas BoW vs TF-IDF](assets/recall_per_kelas.png)
+![Perbandingan Recall per Kelas BoW vs TF-IDF](assets/recall_per_kelas_ipynb.png)
 
 > **Temuan Utama:**
 > 1. **TF-IDF unggul tipis** di seluruh metrik data uji (`+0,93` poin % *accuracy*, `+0,0099` *macro F1*) terutama karena peningkatan *recall* kelas `POSITIVE` dari `75,52%` menjadi `81,12%` (`+5,60` poin %).
@@ -207,7 +207,7 @@ Ambang status heuristik:
 - `45% – < 75%` → **`PERLU PENINJAUAN`**
 - `< 45%` → **`BERISIKO TINGGI (WASPADA)`**
 
-![Simulasi Indeks Sentimen Reputasi Merchant LaQris](assets/simulasi_reputasi_merchant.png)
+![Simulasi Indeks Sentimen Reputasi Merchant LaQris](assets/simulasi_reputasi_merchant_ipynb.png)
 
 > Indeks ini berfungsi sebagai **salah satu sinyal pendukung evaluasi reputasi *merchant*** pada LaQris, bukan satu-satunya penentu keputusan pemblokiran.
 
