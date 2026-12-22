@@ -1,0 +1,859 @@
+id,text,category,severity,sentiment,qr_type
+SHORT-NEG-142,"Mencurigakan, scan QRIS di Toko Berkah malah mengarah ke e-wallet pribadi.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-033,Hati-hati stiker QRIS di Soto Cak Har ditempel stiker palsu!,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-121,Notifikasi uang masuk langsung bunyi di soundbox kasir.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-209,"Pembayaran QRIS lancar, nama toko Laundry Express sesuai.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-095,Antrean ramai jadi tidak sempat periksa nama penerima QRIS.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-242,Nama penerima di layar HP beda jauh dengan plang Laundry Express.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-004,"Stiker QRIS di Bakso Pak Kumis sobek dan pudar, susah banget discan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-267,"Lancar jaya bayar QRIS di Warung Bu Imas, tidak ada potongan.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-272,Masih bingung apakah QRIS di meja Apotek Sehat tadi sudah terverifikasi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-251,Harga dinaikkan sepihak oleh kasir Laundry Express karena bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-009,"Identitas merchant tidak cocok, malah muncul nama PT bodong.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-042,Saya kurang memperhatikan nama merchant pas scan QRIS di Bakso Pak Kumis.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-051,Kasir Apotek Sehat minta biaya tambahan Rp2.000 kalau bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-080,Masih bingung apakah QRIS di meja Soto Cak Har tadi sudah terverifikasi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-173,"Pelayanan kasir Laundry Express buruk, memaksa bayar tunai saja.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-199,"Mantap, nama merchant di layar cocok dengan plang Bakso Pak Kumis.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-171,"Pembayaran di Laundry Express terlihat selesai, tapi bikin agak bingung.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-180,"Aplikasi langsung saya tutup setelah bayar, belum sempat lihat nama toko.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-026,Saya kurang memperhatikan nama merchant pas scan QRIS di Martabak 88.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-046,"Notifikasi di BCA Mobile muncul sekilas saja, lupa baca detailnya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-108,Tolong bantu cek transaksi QRIS saya barusan di Toko Berkah ya.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-062,"Mencurigakan, scan QRIS di Bakso Pak Kumis malah mengarah ke e-wallet pribadi.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-214,"Dikenakan surcharge ekstra saat transaksi QRIS di Laundry Express, merugikan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-055,Kasir Kopi Kenangan Senja judes dan menolak pembayaran pakai QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-277,"Penipuan stiker timpaan di meja kasir Kedai Mie Aceh, nama rekening pribadi!",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-138,"QRIS asli, stiker terpasang rapi di meja kasir Bengkel Jaya.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-235,Harga dinaikkan sepihak oleh kasir Bengkel Jaya karena bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-155,"Pembayaran di Kopi Kenangan Senja terlihat selesai, tapi bikin agak bingung.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-285,"Pelayanan kasir Laundry Express buruk, memaksa bayar tunai saja.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-147,"Tadi buru-buru bayar di Kedai Mie Aceh, tolong cek apakah aman.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-011,"Pembayaran di Toko Berkah terlihat selesai, tapi bikin agak bingung.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-236,Tolong bantu cek transaksi QRIS saya barusan di Martabak 88 ya.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-060,"Stiker QRIS mengelupas separuh, kamera HP tidak bisa fokus.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-007,"Struk digital belum sempat saya baca, tapi saldo sudah terpotong.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-137,Notifikasi uang masuk langsung bunyi di soundbox kasir.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-243,"Tadi buru-buru bayar di Warung Bu Imas, tolong cek apakah aman.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-086,"Dikenakan surcharge ekstra saat transaksi QRIS di Toko Berkah, merugikan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-097,"Pembayaran QRIS lancar, nama toko Bengkel Jaya sesuai.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-005,"Agak ragu status pembayarannya tadi di Bakso Pak Kumis, mohon diverifikasi.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-121,"Identitas merchant tidak cocok, malah muncul nama PT bodong.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-040,Bayar pakai QRIS di Kopi Kenangan Senja praktis dan aman.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-068,"Nominal pas, tidak ada biaya tambahan saat scan QRIS.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-263,Kasir Kopi Kenangan Senja judes dan menolak pembayaran pakai QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-043,"Pembayaran di Bengkel Jaya terlihat selesai, tapi bikin agak bingung.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-266,"QRIS asli, stiker terpasang rapi di meja kasir Bakso Pak Kumis.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-031,Tidak ada masalah saat scan QRIS di Apotek Sehat.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-075,"Pembayaran di Apotek Sehat terlihat selesai, tapi bikin agak bingung.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-273,Hati-hati stiker QRIS di Toko Berkah ditempel stiker palsu!,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-035,Kasir Kedai Mie Aceh minta biaya tambahan Rp2.000 kalau bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-186,Awas ada stiker tempelan menutupi QRIS resmi di Kedai Mie Aceh.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-065,Hati-hati stiker QRIS di Bengkel Jaya ditempel stiker palsu!,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-021,"Agak ragu status pembayarannya tadi di Toko Berkah, mohon diverifikasi.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-065,"Sudah scan QRIS di Warung Bu Imas, tapi lupa cek detail struknya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-214,Suara kasir Soto Cak Har kurang jelas pas saya scan QRIS tadi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-231,Kasir Bakso Pak Kumis judes dan menolak pembayaran pakai QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-157,Tadi sempat ragu waktu konfirmasi nominal QRIS di Warung Bu Imas.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-284,Tolong bantu cek transaksi QRIS saya barusan di Bengkel Jaya ya.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-175,Tidak ada masalah saat scan QRIS di Martabak 88.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-245,Barcode QRIS bersih dan langsung terbaca di BRImo.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-024,Bayar pakai QRIS di Toko Berkah praktis dan aman.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-261,Barcode QRIS bersih dan langsung terbaca di DANA.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-149,"Penipuan stiker timpaan di meja kasir Soto Cak Har, nama rekening pribadi!",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-109,Tadi sempat ragu waktu konfirmasi nominal QRIS di Toko Berkah.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-067,"Kasir ramah, proses bayar QRIS aman tanpa kendala.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-169,Notifikasi uang masuk langsung bunyi di soundbox kasir.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-213,"Penipuan stiker timpaan di meja kasir Bakso Pak Kumis, nama rekening pribadi!",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-227,"Tadi buru-buru bayar di Bakso Pak Kumis, tolong cek apakah aman.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-045,"Pelayanan kasir Soto Cak Har buruk, memaksa bayar tunai saja.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-101,"Penipuan stiker timpaan di meja kasir Soto Cak Har, nama rekening pribadi!",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-283,Harga dinaikkan sepihak oleh kasir Laundry Express karena bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-098,Nama penerima di layar HP beda jauh dengan plang Kopi Kenangan Senja.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-111,Tidak ada masalah saat scan QRIS di Warung Bu Imas.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-087,"Mantap, nama merchant di layar cocok dengan plang Warung Bu Imas.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-009,Belum yakin transaksi QRIS di Apotek Sehat tadi sudah masuk atau belum.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-140,"Bukti transfer QRIS langsung keluar di BCA Mobile, mantap.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-133,"Penipuan stiker timpaan di meja kasir Kedai Mie Aceh, nama rekening pribadi!",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-188,Tolong bantu cek transaksi QRIS saya barusan di Apotek Sehat ya.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-210,"Transaksi selesai, cuma agak bingung sama tampilan konfirmasinya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-097,Hati-hati stiker QRIS di Laundry Express ditempel stiker palsu!,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-064,"Stiker QRIS terlindung akrilik bersih, proses bayar cepat.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-252,"Stiker QRIS mengelupas separuh, kamera HP tidak bisa fokus.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-213,Barcode QRIS bersih dan langsung terbaca di OVO.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-114,Nama penerima di layar HP beda jauh dengan plang Apotek Sehat.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-066,Scan QRIS cepat dan struk langsung masuk.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-178,Nama penerima di layar HP beda jauh dengan plang Warung Bu Imas.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-202,Awas ada stiker tempelan menutupi QRIS resmi di Bakso Pak Kumis.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-079,Tidak ada masalah saat scan QRIS di Kedai Mie Aceh.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-228,"Nominal pas, tidak ada biaya tambahan saat scan QRIS.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-212,"Nominal pas, tidak ada biaya tambahan saat scan QRIS.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-232,Bayar pakai QRIS di Apotek Sehat praktis dan aman.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-001,"Sudah scan QRIS di Bakso Pak Kumis, tapi lupa cek detail struknya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-269,Tadi sempat ragu waktu konfirmasi nominal QRIS di Martabak 88.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-053,"Agak ragu status pembayarannya tadi di Bakso Pak Kumis, mohon diverifikasi.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-137,"Identitas merchant tidak cocok, malah muncul nama PT bodong.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-105,"Identitas merchant tidak cocok, malah muncul nama PT bodong.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-050,Scan QRIS cepat dan struk langsung masuk.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-237,Tadi sempat ragu waktu konfirmasi nominal QRIS di Toko Berkah.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-169,"Identitas merchant tidak cocok, malah muncul nama PT bodong.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-283,"Pembayaran di Toko Berkah terlihat selesai, tapi bikin agak bingung.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-085,"Penipuan stiker timpaan di meja kasir Kedai Mie Aceh, nama rekening pribadi!",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-094,"Mencurigakan, scan QRIS di Bakso Pak Kumis malah mengarah ke e-wallet pribadi.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-282,Awas ada stiker tempelan menutupi QRIS resmi di Kedai Mie Aceh.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-067,Kasir Soto Cak Har minta biaya tambahan Rp2.000 kalau bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-194,Nama penerima di layar HP beda jauh dengan plang Soto Cak Har.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-034,Scan QRIS cepat dan struk langsung masuk.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-032,"Stiker QRIS terlindung akrilik bersih, proses bayar cepat.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-264,Tadi ada tampilan yang agak aneh setelah scan di Soto Cak Har.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-034,Nama penerima di layar HP beda jauh dengan plang Bengkel Jaya.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-196,"Aplikasi langsung saya tutup setelah bayar, belum sempat lihat nama toko.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-047,Saldo terpotong tapi kasir Bakso Pak Kumis bilang uang belum masuk.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-077,"Pelayanan kasir Soto Cak Har oke, scan QRIS hitungan detik.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-248,Bayar pakai QRIS di Soto Cak Har praktis dan aman.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-194,"Transaksi selesai, cuma agak bingung sama tampilan konfirmasinya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-282,"QRIS asli, stiker terpasang rapi di meja kasir Warung Bu Imas.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-110,"Aman banget transaksi QRIS statis di Kedai Mie Aceh, sesuai nominal.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-073,Notifikasi uang masuk langsung bunyi di soundbox kasir.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-078,"Aman banget transaksi QRIS statis di Kopi Kenangan Senja, sesuai nominal.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-264,"Barcode QRIS di Kopi Kenangan Senja buram kena minyak, scanner gagal baca.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-259,"Tadi buru-buru bayar di Kopi Kenangan Senja, tolong cek apakah aman.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-083,"Kasir ramah, proses bayar QRIS aman tanpa kendala.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-258,"Transaksi selesai, cuma agak bingung sama tampilan konfirmasinya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-072,Tadi ada tampilan yang agak aneh setelah scan di Kopi Kenangan Senja.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-216,Tadi ada tampilan yang agak aneh setelah scan di Toko Berkah.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-231,"Struk digital belum sempat saya baca, tapi saldo sudah terpotong.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-168,Tadi ada tampilan yang agak aneh setelah scan di Soto Cak Har.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-098,"Transaksi selesai, cuma agak bingung sama tampilan konfirmasinya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-092,Tolong bantu cek transaksi QRIS saya barusan di Martabak 88 ya.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-127,Saldo terpotong tapi kasir Apotek Sehat bilang uang belum masuk.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-017,"Sudah scan QRIS di Kopi Kenangan Senja, tapi lupa cek detail struknya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-061,Tadi sempat ragu waktu konfirmasi nominal QRIS di Martabak 88.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-006,Transaksi QRIS sukses seketika di Laundry Express.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-055,"Mantap, nama merchant di layar cocok dengan plang Bengkel Jaya.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-139,"Pembayaran di Apotek Sehat terlihat selesai, tapi bikin agak bingung.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-006,Suara kasir Kopi Kenangan Senja kurang jelas pas saya scan QRIS tadi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-276,"Nominal pas, tidak ada biaya tambahan saat scan QRIS.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-098,Scan QRIS cepat dan struk langsung masuk.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-116,"Stiker QRIS di Kedai Mie Aceh sobek dan pudar, susah banget discan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-250,Awas ada stiker tempelan menutupi QRIS resmi di Apotek Sehat.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-159,Antrean ramai jadi tidak sempat periksa nama penerima QRIS.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-279,Kasir Warung Bu Imas judes dan menolak pembayaran pakai QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-222,"Notifikasi di OVO muncul sekilas saja, lupa baca detailnya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-085,Barcode QRIS bersih dan langsung terbaca di BRImo.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-011,"Lancar jaya bayar QRIS di Bengkel Jaya, tidak ada potongan.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-081,Hati-hati stiker QRIS di Apotek Sehat ditempel stiker palsu!,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-047,Antrean ramai jadi tidak sempat periksa nama penerima QRIS.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-100,"Stiker QRIS di Laundry Express sobek dan pudar, susah banget discan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-119,"Mantap, nama merchant di layar cocok dengan plang Toko Berkah.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-260,"Nominal pas, tidak ada biaya tambahan saat scan QRIS.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-255,Tidak ada masalah saat scan QRIS di Kedai Mie Aceh.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-030,"Aman banget transaksi QRIS statis di Kedai Mie Aceh, sesuai nominal.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-211,"Kasir ramah, proses bayar QRIS aman tanpa kendala.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-096,Masih bingung apakah QRIS di meja Kedai Mie Aceh tadi sudah terverifikasi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-214,Transaksi QRIS sukses seketika di Apotek Sehat.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-222,"Mencurigakan, scan QRIS di Soto Cak Har malah mengarah ke e-wallet pribadi.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-082,Scan QRIS cepat dan struk langsung masuk.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-143,Saldo terpotong tapi kasir Bakso Pak Kumis bilang uang belum masuk.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-057,Belum yakin transaksi QRIS di Toko Berkah tadi sudah masuk atau belum.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-254,"Notifikasi di BCA Mobile muncul sekilas saja, lupa baca detailnya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-029,Tadi sempat ragu waktu konfirmasi nominal QRIS di Bakso Pak Kumis.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-182,"Dikenakan surcharge ekstra saat transaksi QRIS di Apotek Sehat, merugikan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-210,Scan QRIS cepat dan struk langsung masuk.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-251,"Lancar jaya bayar QRIS di Apotek Sehat, tidak ada potongan.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-233,Belum yakin transaksi QRIS di Bengkel Jaya tadi sudah masuk atau belum.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-163,Kasir Kedai Mie Aceh minta biaya tambahan Rp2.000 kalau bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-126,"Notifikasi di GoPay muncul sekilas saja, lupa baca detailnya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-118,"Dikenakan surcharge ekstra saat transaksi QRIS di Apotek Sehat, merugikan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-205,Tadi sempat ragu waktu konfirmasi nominal QRIS di Bengkel Jaya.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-039,Kasir Soto Cak Har judes dan menolak pembayaran pakai QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-236,"Bukti transfer QRIS langsung keluar di BCA Mobile, mantap.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-048,Masih bingung apakah QRIS di meja Martabak 88 tadi sudah terverifikasi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-216,Bayar pakai QRIS di Kedai Mie Aceh praktis dan aman.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-221,"Pelayanan kasir Bengkel Jaya buruk, memaksa bayar tunai saja.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-008,Bayar pakai QRIS di Kedai Mie Aceh praktis dan aman.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-193,"Pembayaran QRIS lancar, nama toko Soto Cak Har sesuai.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-156,"Bukti transfer QRIS langsung keluar di BRImo, mantap.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-034,"Transaksi selesai, cuma agak bingung sama tampilan konfirmasinya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-102,Transaksi QRIS sukses seketika di Martabak 88.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-083,"Tadi buru-buru bayar di Bakso Pak Kumis, tolong cek apakah aman.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-208,Staf Warung Bu Imas menolak QRIS dengan alasan minimal belanja Rp30.000.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-111,Saldo terpotong tapi kasir Apotek Sehat bilang uang belum masuk.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-198,Suara kasir Warung Bu Imas kurang jelas pas saya scan QRIS tadi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-003,"Kasir ramah, proses bayar QRIS aman tanpa kendala.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-197,Barcode QRIS bersih dan langsung terbaca di OVO.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-179,"Tadi buru-buru bayar di Kedai Mie Aceh, tolong cek apakah aman.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-020,"Stiker QRIS di Bakso Pak Kumis sobek dan pudar, susah banget discan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-219,"Lancar jaya bayar QRIS di Kopi Kenangan Senja, tidak ada potongan.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-195,Kasir Martabak 88 minta biaya tambahan Rp2.000 kalau bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-202,Saya kurang memperhatikan nama merchant pas scan QRIS di Toko Berkah.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-229,"Penipuan stiker timpaan di meja kasir Kedai Mie Aceh, nama rekening pribadi!",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-263,"Struk digital belum sempat saya baca, tapi saldo sudah terpotong.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-031,Antrean ramai jadi tidak sempat periksa nama penerima QRIS.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-233,"Identitas merchant tidak cocok, malah muncul nama PT bodong.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-184,"Barcode QRIS di Kedai Mie Aceh buram kena minyak, scanner gagal baca.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-247,"Struk digital belum sempat saya baca, tapi saldo sudah terpotong.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-093,"Pelayanan kasir Bengkel Jaya buruk, memaksa bayar tunai saja.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-041,Belum yakin transaksi QRIS di Soto Cak Har tadi sudah masuk atau belum.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-131,"Tadi buru-buru bayar di Toko Berkah, tolong cek apakah aman.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-080,"Stiker QRIS terlindung akrilik bersih, proses bayar cepat.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-149,Barcode QRIS bersih dan langsung terbaca di DANA.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-140,Tolong bantu cek transaksi QRIS saya barusan di Kedai Mie Aceh ya.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-281,Notifikasi uang masuk langsung bunyi di soundbox kasir.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-141,Tadi sempat ragu waktu konfirmasi nominal QRIS di Bengkel Jaya.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-078,"Notifikasi di ShopeePay muncul sekilas saja, lupa baca detailnya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-109,"Pelayanan kasir Apotek Sehat buruk, memaksa bayar tunai saja.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-166,Suara kasir Warung Bu Imas kurang jelas pas saya scan QRIS tadi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-252,Tolong bantu cek transaksi QRIS saya barusan di Soto Cak Har ya.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-134,Transaksi QRIS sukses seketika di Soto Cak Har.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-145,"Sudah scan QRIS di Laundry Express, tapi lupa cek detail struknya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-166,Transaksi QRIS sukses seketika di Laundry Express.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-240,Masih bingung apakah QRIS di meja Bengkel Jaya tadi sudah terverifikasi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-056,Bayar pakai QRIS di Soto Cak Har praktis dan aman.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-193,"Sudah scan QRIS di Apotek Sehat, tapi lupa cek detail struknya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-253,"Pelayanan kasir Bakso Pak Kumis buruk, memaksa bayar tunai saja.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-242,"Transaksi selesai, cuma agak bingung sama tampilan konfirmasinya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-144,Masih bingung apakah QRIS di meja Toko Berkah tadi sudah terverifikasi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-149,"Agak ragu status pembayarannya tadi di Martabak 88, mohon diverifikasi.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-205,"Pelayanan kasir Warung Bu Imas oke, scan QRIS hitungan detik.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-019,Kasir Martabak 88 minta biaya tambahan Rp2.000 kalau bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-013,"Pelayanan kasir Kedai Mie Aceh buruk, memaksa bayar tunai saja.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-267,Harga dinaikkan sepihak oleh kasir Laundry Express karena bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-049,"Sudah scan QRIS di Bakso Pak Kumis, tapi lupa cek detail struknya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-220,"Stiker QRIS mengelupas separuh, kamera HP tidak bisa fokus.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-061,"Pelayanan kasir Toko Berkah oke, scan QRIS hitungan detik.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-200,Bayar pakai QRIS di Warung Bu Imas praktis dan aman.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-146,"Transaksi selesai, cuma agak bingung sama tampilan konfirmasinya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-079,Saldo terpotong tapi kasir Bakso Pak Kumis bilang uang belum masuk.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-162,"Transaksi selesai, cuma agak bingung sama tampilan konfirmasinya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-015,Antrean ramai jadi tidak sempat periksa nama penerima QRIS.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-001,Hati-hati stiker QRIS di Kopi Kenangan Senja ditempel stiker palsu!,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-013,Tadi sempat ragu waktu konfirmasi nominal QRIS di Laundry Express.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-212,"Aplikasi langsung saya tutup setelah bayar, belum sempat lihat nama toko.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-282,Saya kurang memperhatikan nama merchant pas scan QRIS di Martabak 88.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-132,"Aplikasi langsung saya tutup setelah bayar, belum sempat lihat nama toko.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-024,Tadi ada tampilan yang agak aneh setelah scan di Soto Cak Har.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-125,"Pelayanan kasir Warung Bu Imas buruk, memaksa bayar tunai saja.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-215,"Struk digital belum sempat saya baca, tapi saldo sudah terpotong.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-201,"Identitas merchant tidak cocok, malah muncul nama PT bodong.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-091,"Lancar jaya bayar QRIS di Kedai Mie Aceh, tidak ada potongan.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-262,"Dikenakan surcharge ekstra saat transaksi QRIS di Soto Cak Har, merugikan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-182,Transaksi QRIS sukses seketika di Kedai Mie Aceh.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-274,Nama penerima di layar HP beda jauh dengan plang Soto Cak Har.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-124,Tolong bantu cek transaksi QRIS saya barusan di Toko Berkah ya.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-028,"Stiker QRIS mengelupas separuh, kamera HP tidak bisa fokus.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-159,Tidak ada masalah saat scan QRIS di Kedai Mie Aceh.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-070,Transaksi QRIS sukses seketika di Warung Bu Imas.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-134,"Dikenakan surcharge ekstra saat transaksi QRIS di Toko Berkah, merugikan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-132,"Nominal pas, tidak ada biaya tambahan saat scan QRIS.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-045,"Pelayanan kasir Martabak 88 oke, scan QRIS hitungan detik.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-192,Staf Soto Cak Har menolak QRIS dengan alasan minimal belanja Rp30.000.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-071,"Mantap, nama merchant di layar cocok dengan plang Kedai Mie Aceh.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-063,Saldo terpotong tapi kasir Apotek Sehat bilang uang belum masuk.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-240,Staf Kedai Mie Aceh menolak QRIS dengan alasan minimal belanja Rp30.000.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-241,Hati-hati stiker QRIS di Laundry Express ditempel stiker palsu!,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-200,Tadi ada tampilan yang agak aneh setelah scan di Laundry Express.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-120,Tadi ada tampilan yang agak aneh setelah scan di Apotek Sehat.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-240,"Stiker QRIS terlindung akrilik bersih, proses bayar cepat.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-136,Bayar pakai QRIS di Toko Berkah praktis dan aman.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-165,Barcode QRIS bersih dan langsung terbaca di GoPay.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-029,"Pelayanan kasir Laundry Express oke, scan QRIS hitungan detik.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-172,Tolong bantu cek transaksi QRIS saya barusan di Laundry Express ya.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-194,Scan QRIS cepat dan struk langsung masuk.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-082,"Transaksi selesai, cuma agak bingung sama tampilan konfirmasinya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-182,Suara kasir Apotek Sehat kurang jelas pas saya scan QRIS tadi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-067,"Tadi buru-buru bayar di Martabak 88, tolong cek apakah aman.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-141,"Pelayanan kasir Toko Berkah oke, scan QRIS hitungan detik.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-174,"Aman banget transaksi QRIS statis di Soto Cak Har, sesuai nominal.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-007,"Mantap, nama merchant di layar cocok dengan plang Warung Bu Imas.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-274,"Transaksi selesai, cuma agak bingung sama tampilan konfirmasinya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-059,"Pembayaran di Bakso Pak Kumis terlihat selesai, tapi bikin agak bingung.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-074,"QRIS asli, stiker terpasang rapi di meja kasir Soto Cak Har.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-023,Kasir Kopi Kenangan Senja judes dan menolak pembayaran pakai QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-014,"Notifikasi di BRImo muncul sekilas saja, lupa baca detailnya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-135,"Struk digital belum sempat saya baca, tapi saldo sudah terpotong.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-146,Scan QRIS cepat dan struk langsung masuk.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-235,"Lancar jaya bayar QRIS di Martabak 88, tidak ada potongan.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-221,"Pelayanan kasir Bakso Pak Kumis oke, scan QRIS hitungan detik.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-040,"Barcode QRIS di Soto Cak Har buram kena minyak, scanner gagal baca.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-074,Saya kurang memperhatikan nama merchant pas scan QRIS di Kedai Mie Aceh.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-133,Barcode QRIS bersih dan langsung terbaca di DANA.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-137,Belum yakin transaksi QRIS di Soto Cak Har tadi sudah masuk atau belum.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-193,Hati-hati stiker QRIS di Kopi Kenangan Senja ditempel stiker palsu!,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-192,Masih bingung apakah QRIS di meja Laundry Express tadi sudah terverifikasi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-042,"QRIS asli, stiker terpasang rapi di meja kasir Toko Berkah.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-245,"Agak ragu status pembayarannya tadi di Kopi Kenangan Senja, mohon diverifikasi.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-109,"Pelayanan kasir Apotek Sehat oke, scan QRIS hitungan detik.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-245,"Penipuan stiker timpaan di meja kasir Warung Bu Imas, nama rekening pribadi!",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-057,Notifikasi uang masuk langsung bunyi di soundbox kasir.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-058,Awas ada stiker tempelan menutupi QRIS resmi di Toko Berkah.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-151,"Struk digital belum sempat saya baca, tapi saldo sudah terpotong.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-140,"Stiker QRIS mengelupas separuh, kamera HP tidak bisa fokus.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-025,Notifikasi uang masuk langsung bunyi di soundbox kasir.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-164,"Aplikasi langsung saya tutup setelah bayar, belum sempat lihat nama toko.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-111,Antrean ramai jadi tidak sempat periksa nama penerima QRIS.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-227,Kasir Kopi Kenangan Senja minta biaya tambahan Rp2.000 kalau bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-052,"Nominal pas, tidak ada biaya tambahan saat scan QRIS.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-090,Saya kurang memperhatikan nama merchant pas scan QRIS di Martabak 88.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-216,"Barcode QRIS di Apotek Sehat buram kena minyak, scanner gagal baca.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-267,"Pembayaran di Toko Berkah terlihat selesai, tapi bikin agak bingung.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-265,Notifikasi uang masuk langsung bunyi di soundbox kasir.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-018,Nama penerima di layar HP beda jauh dengan plang Warung Bu Imas.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-022,"Dikenakan surcharge ekstra saat transaksi QRIS di Bakso Pak Kumis, merugikan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-166,"Dikenakan surcharge ekstra saat transaksi QRIS di Kopi Kenangan Senja, merugikan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-038,Suara kasir Warung Bu Imas kurang jelas pas saya scan QRIS tadi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-019,"Kasir ramah, proses bayar QRIS aman tanpa kendala.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-049,Hati-hati stiker QRIS di Warung Bu Imas ditempel stiker palsu!,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-163,"Tadi buru-buru bayar di Kedai Mie Aceh, tolong cek apakah aman.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-084,"Nominal pas, tidak ada biaya tambahan saat scan QRIS.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-062,"Aman banget transaksi QRIS statis di Warung Bu Imas, sesuai nominal.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-273,"Pembayaran QRIS lancar, nama toko Apotek Sehat sesuai.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-286,"Aman banget transaksi QRIS statis di Laundry Express, sesuai nominal.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-066,"Transaksi selesai, cuma agak bingung sama tampilan konfirmasinya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-143,Antrean ramai jadi tidak sempat periksa nama penerima QRIS.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-146,Nama penerima di layar HP beda jauh dengan plang Kedai Mie Aceh.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-183,"Mantap, nama merchant di layar cocok dengan plang Martabak 88.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-070,Suara kasir Apotek Sehat kurang jelas pas saya scan QRIS tadi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-250,Saya kurang memperhatikan nama merchant pas scan QRIS di Kedai Mie Aceh.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-224,"Stiker QRIS terlindung akrilik bersih, proses bayar cepat.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-247,Kasir Toko Berkah judes dan menolak pembayaran pakai QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-091,Harga dinaikkan sepihak oleh kasir Toko Berkah karena bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-076,Tolong bantu cek transaksi QRIS saya barusan di Soto Cak Har ya.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-127,Antrean ramai jadi tidak sempat periksa nama penerima QRIS.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-172,"Stiker QRIS mengelupas separuh, kamera HP tidak bisa fokus.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-244,"Aplikasi langsung saya tutup setelah bayar, belum sempat lihat nama toko.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-177,"Pembayaran QRIS lancar, nama toko Laundry Express sesuai.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-010,Awas ada stiker tempelan menutupi QRIS resmi di Kedai Mie Aceh.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-239,Saldo terpotong tapi kasir Warung Bu Imas bilang uang belum masuk.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-164,"Nominal pas, tidak ada biaya tambahan saat scan QRIS.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-249,Notifikasi uang masuk langsung bunyi di soundbox kasir.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-141,"Pelayanan kasir Warung Bu Imas buruk, memaksa bayar tunai saja.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-187,Harga dinaikkan sepihak oleh kasir Laundry Express karena bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-075,"Lancar jaya bayar QRIS di Kopi Kenangan Senja, tidak ada potongan.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-114,Scan QRIS cepat dan struk langsung masuk.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-007,Kasir Martabak 88 judes dan menolak pembayaran pakai QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-099,Kasir Kedai Mie Aceh minta biaya tambahan Rp2.000 kalau bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-105,Notifikasi uang masuk langsung bunyi di soundbox kasir.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-115,"Kasir ramah, proses bayar QRIS aman tanpa kendala.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-077,Tadi sempat ragu waktu konfirmasi nominal QRIS di Kopi Kenangan Senja.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-093,"Pelayanan kasir Bengkel Jaya oke, scan QRIS hitungan detik.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-150,"Dikenakan surcharge ekstra saat transaksi QRIS di Laundry Express, merugikan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-090,"QRIS asli, stiker terpasang rapi di meja kasir Apotek Sehat.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-051,"Tadi buru-buru bayar di Kopi Kenangan Senja, tolong cek apakah aman.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-197,"Agak ragu status pembayarannya tadi di Kopi Kenangan Senja, mohon diverifikasi.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-217,"Identitas merchant tidak cocok, malah muncul nama PT bodong.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-228,"Stiker QRIS di Soto Cak Har sobek dan pudar, susah banget discan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-241,"Sudah scan QRIS di Soto Cak Har, tapi lupa cek detail struknya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-246,Suara kasir Bengkel Jaya kurang jelas pas saya scan QRIS tadi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-095,Tidak ada masalah saat scan QRIS di Toko Berkah.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-012,"Bukti transfer QRIS langsung keluar di BCA Mobile, mantap.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-113,"Sudah scan QRIS di Martabak 88, tapi lupa cek detail struknya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-044,"Bukti transfer QRIS langsung keluar di DANA, mantap.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-043,"Lancar jaya bayar QRIS di Soto Cak Har, tidak ada potongan.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-044,Tolong bantu cek transaksi QRIS saya barusan di Apotek Sehat ya.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-168,Bayar pakai QRIS di Laundry Express praktis dan aman.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-180,"Stiker QRIS di Martabak 88 sobek dan pudar, susah banget discan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-179,Kasir Laundry Express minta biaya tambahan Rp2.000 kalau bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-084,"Stiker QRIS di Laundry Express sobek dan pudar, susah banget discan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-177,"Sudah scan QRIS di Laundry Express, tapi lupa cek detail struknya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-179,"Kasir ramah, proses bayar QRIS aman tanpa kendala.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-072,"Barcode QRIS di Bakso Pak Kumis buram kena minyak, scanner gagal baca.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-138,Awas ada stiker tempelan menutupi QRIS resmi di Laundry Express.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-178,Scan QRIS cepat dan struk langsung masuk.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-017,Hati-hati stiker QRIS di Warung Bu Imas ditempel stiker palsu!,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-243,Kasir Bakso Pak Kumis minta biaya tambahan Rp2.000 kalau bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-024,"Barcode QRIS di Kopi Kenangan Senja buram kena minyak, scanner gagal baca.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-258,Scan QRIS cepat dan struk langsung masuk.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-119,"Struk digital belum sempat saya baca, tapi saldo sudah terpotong.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-050,"Transaksi selesai, cuma agak bingung sama tampilan konfirmasinya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-249,Belum yakin transaksi QRIS di Kedai Mie Aceh tadi sudah masuk atau belum.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-016,"Stiker QRIS terlindung akrilik bersih, proses bayar cepat.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-004,"Nominal pas, tidak ada biaya tambahan saat scan QRIS.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-185,"Identitas merchant tidak cocok, malah muncul nama PT bodong.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-257,"Pembayaran QRIS lancar, nama toko Soto Cak Har sesuai.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-168,"Barcode QRIS di Kedai Mie Aceh buram kena minyak, scanner gagal baca.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-154,Saya kurang memperhatikan nama merchant pas scan QRIS di Soto Cak Har.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-097,"Sudah scan QRIS di Martabak 88, tapi lupa cek detail struknya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-223,Tidak ada masalah saat scan QRIS di Martabak 88.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-183,"Struk digital belum sempat saya baca, tapi saldo sudah terpotong.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-014,"Mencurigakan, scan QRIS di Kedai Mie Aceh malah mengarah ke e-wallet pribadi.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-103,"Struk digital belum sempat saya baca, tapi saldo sudah terpotong.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-039,"Struk digital belum sempat saya baca, tapi saldo sudah terpotong.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-228,"Aplikasi langsung saya tutup setelah bayar, belum sempat lihat nama toko.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-010,"QRIS asli, stiker terpasang rapi di meja kasir Laundry Express.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-250,"QRIS asli, stiker terpasang rapi di meja kasir Bengkel Jaya.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-023,"Mantap, nama merchant di layar cocok dengan plang Warung Bu Imas.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-071,"Struk digital belum sempat saya baca, tapi saldo sudah terpotong.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-222,"Aman banget transaksi QRIS statis di Kopi Kenangan Senja, sesuai nominal.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-011,Harga dinaikkan sepihak oleh kasir Soto Cak Har karena bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-167,Kasir Toko Berkah judes dan menolak pembayaran pakai QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-271,Saldo terpotong tapi kasir Martabak 88 bilang uang belum masuk.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-260,"Aplikasi langsung saya tutup setelah bayar, belum sempat lihat nama toko.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-055,"Struk digital belum sempat saya baca, tapi saldo sudah terpotong.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-147,Kasir Laundry Express minta biaya tambahan Rp2.000 kalau bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-204,"Bukti transfer QRIS langsung keluar di BRImo, mantap.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-238,"Aman banget transaksi QRIS statis di Warung Bu Imas, sesuai nominal.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-094,"Aman banget transaksi QRIS statis di Kopi Kenangan Senja, sesuai nominal.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-165,"Agak ragu status pembayarannya tadi di Laundry Express, mohon diverifikasi.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-285,Tadi sempat ragu waktu konfirmasi nominal QRIS di Warung Bu Imas.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-257,"Sudah scan QRIS di Bakso Pak Kumis, tapi lupa cek detail struknya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-285,"Pelayanan kasir Toko Berkah oke, scan QRIS hitungan detik.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-185,Notifikasi uang masuk langsung bunyi di soundbox kasir.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-124,"Stiker QRIS mengelupas separuh, kamera HP tidak bisa fokus.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-160,Masih bingung apakah QRIS di meja Martabak 88 tadi sudah terverifikasi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-154,"QRIS asli, stiker terpasang rapi di meja kasir Martabak 88.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-076,"Bukti transfer QRIS langsung keluar di ShopeePay, mantap.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-219,Harga dinaikkan sepihak oleh kasir Soto Cak Har karena bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-248,Tadi ada tampilan yang agak aneh setelah scan di Kedai Mie Aceh.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-278,Transaksi QRIS sukses seketika di Laundry Express.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-069,Barcode QRIS bersih dan langsung terbaca di BRImo.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-262,Suara kasir Soto Cak Har kurang jelas pas saya scan QRIS tadi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-189,"Pelayanan kasir Kedai Mie Aceh oke, scan QRIS hitungan detik.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-272,"Stiker QRIS terlindung akrilik bersih, proses bayar cepat.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-139,Harga dinaikkan sepihak oleh kasir Bengkel Jaya karena bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-253,Tadi sempat ragu waktu konfirmasi nominal QRIS di Soto Cak Har.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-237,"Pelayanan kasir Bengkel Jaya oke, scan QRIS hitungan detik.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-089,Notifikasi uang masuk langsung bunyi di soundbox kasir.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-218,Awas ada stiker tempelan menutupi QRIS resmi di Bakso Pak Kumis.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-118,Transaksi QRIS sukses seketika di Laundry Express.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-126,"Aman banget transaksi QRIS statis di Warung Bu Imas, sesuai nominal.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-135,Kasir Bengkel Jaya judes dan menolak pembayaran pakai QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-004,"Aplikasi langsung saya tutup setelah bayar, belum sempat lihat nama toko.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-239,Tidak ada masalah saat scan QRIS di Soto Cak Har.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-001,"Pembayaran QRIS lancar, nama toko Kedai Mie Aceh sesuai.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-278,"Dikenakan surcharge ekstra saat transaksi QRIS di Toko Berkah, merugikan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-148,"Aplikasi langsung saya tutup setelah bayar, belum sempat lihat nama toko.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-190,"Mencurigakan, scan QRIS di Bengkel Jaya malah mengarah ke e-wallet pribadi.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-110,"Notifikasi di ShopeePay muncul sekilas saja, lupa baca detailnya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-229,"Agak ragu status pembayarannya tadi di Kedai Mie Aceh, mohon diverifikasi.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-127,Tidak ada masalah saat scan QRIS di Kedai Mie Aceh.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-279,"Mantap, nama merchant di layar cocok dengan plang Kedai Mie Aceh.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-096,Staf Bengkel Jaya menolak QRIS dengan alasan minimal belanja Rp30.000.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-117,Barcode QRIS bersih dan langsung terbaca di DANA.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-229,Barcode QRIS bersih dan langsung terbaca di OVO.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-031,Saldo terpotong tapi kasir Soto Cak Har bilang uang belum masuk.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-268,"Stiker QRIS mengelupas separuh, kamera HP tidak bisa fokus.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-201,Belum yakin transaksi QRIS di Toko Berkah tadi sudah masuk atau belum.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-275,"Kasir ramah, proses bayar QRIS aman tanpa kendala.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-033,"Sudah scan QRIS di Martabak 88, tapi lupa cek detail struknya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-015,Saldo terpotong tapi kasir Kopi Kenangan Senja bilang uang belum masuk.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-145,"Pembayaran QRIS lancar, nama toko Bakso Pak Kumis sesuai.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-042,Awas ada stiker tempelan menutupi QRIS resmi di Kedai Mie Aceh.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-256,Masih bingung apakah QRIS di meja Bengkel Jaya tadi sudah terverifikasi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-209,Hati-hati stiker QRIS di Kopi Kenangan Senja ditempel stiker palsu!,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-050,Nama penerima di layar HP beda jauh dengan plang Toko Berkah.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-084,"Aplikasi langsung saya tutup setelah bayar, belum sempat lihat nama toko.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-269,"Pelayanan kasir Bakso Pak Kumis oke, scan QRIS hitungan detik.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-032,Staf Warung Bu Imas menolak QRIS dengan alasan minimal belanja Rp30.000.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-022,Suara kasir Apotek Sehat kurang jelas pas saya scan QRIS tadi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-138,Saya kurang memperhatikan nama merchant pas scan QRIS di Apotek Sehat.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-025,Belum yakin transaksi QRIS di Soto Cak Har tadi sudah masuk atau belum.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-221,Tadi sempat ragu waktu konfirmasi nominal QRIS di Toko Berkah.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-047,Tidak ada masalah saat scan QRIS di Martabak 88.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-064,Masih bingung apakah QRIS di meja Kedai Mie Aceh tadi sudah terverifikasi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-086,Suara kasir Apotek Sehat kurang jelas pas saya scan QRIS tadi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-273,"Sudah scan QRIS di Apotek Sehat, tapi lupa cek detail struknya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-262,Transaksi QRIS sukses seketika di Bakso Pak Kumis.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-196,"Nominal pas, tidak ada biaya tambahan saat scan QRIS.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-286,"Mencurigakan, scan QRIS di Warung Bu Imas malah mengarah ke e-wallet pribadi.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-191,Saldo terpotong tapi kasir Laundry Express bilang uang belum masuk.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-108,"Bukti transfer QRIS langsung keluar di BRImo, mantap.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-060,"Bukti transfer QRIS langsung keluar di BRImo, mantap.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-113,Hati-hati stiker QRIS di Warung Bu Imas ditempel stiker palsu!,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-209,"Sudah scan QRIS di Martabak 88, tapi lupa cek detail struknya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-101,Barcode QRIS bersih dan langsung terbaca di BCA Mobile.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-158,"Notifikasi di BCA Mobile muncul sekilas saja, lupa baca detailnya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-016,Staf Soto Cak Har menolak QRIS dengan alasan minimal belanja Rp30.000.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-199,Kasir Kopi Kenangan Senja judes dan menolak pembayaran pakai QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-117,"Penipuan stiker timpaan di meja kasir Apotek Sehat, nama rekening pribadi!",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-008,"Barcode QRIS di Toko Berkah buram kena minyak, scanner gagal baca.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-180,"Nominal pas, tidak ada biaya tambahan saat scan QRIS.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-019,"Tadi buru-buru bayar di Soto Cak Har, tolong cek apakah aman.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-266,Saya kurang memperhatikan nama merchant pas scan QRIS di Toko Berkah.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-058,"QRIS asli, stiker terpasang rapi di meja kasir Laundry Express.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-256,Staf Kedai Mie Aceh menolak QRIS dengan alasan minimal belanja Rp30.000.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-150,Transaksi QRIS sukses seketika di Apotek Sehat.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-125,"Pelayanan kasir Toko Berkah oke, scan QRIS hitungan detik.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-108,"Stiker QRIS mengelupas separuh, kamera HP tidak bisa fokus.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-174,"Mencurigakan, scan QRIS di Bengkel Jaya malah mengarah ke e-wallet pribadi.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-186,"QRIS asli, stiker terpasang rapi di meja kasir Soto Cak Har.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-005,"Penipuan stiker timpaan di meja kasir Kedai Mie Aceh, nama rekening pribadi!",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-051,"Kasir ramah, proses bayar QRIS aman tanpa kendala.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-056,Tadi ada tampilan yang agak aneh setelah scan di Bakso Pak Kumis.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-161,"Sudah scan QRIS di Warung Bu Imas, tapi lupa cek detail struknya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-276,"Stiker QRIS di Martabak 88 sobek dan pudar, susah banget discan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-234,Saya kurang memperhatikan nama merchant pas scan QRIS di Bakso Pak Kumis.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-036,"Aplikasi langsung saya tutup setelah bayar, belum sempat lihat nama toko.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-068,"Aplikasi langsung saya tutup setelah bayar, belum sempat lihat nama toko.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-223,Saldo terpotong tapi kasir Apotek Sehat bilang uang belum masuk.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-143,Tidak ada masalah saat scan QRIS di Warung Bu Imas.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-185,Belum yakin transaksi QRIS di Bakso Pak Kumis tadi sudah masuk atau belum.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-085,"Agak ragu status pembayarannya tadi di Laundry Express, mohon diverifikasi.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-225,Hati-hati stiker QRIS di Warung Bu Imas ditempel stiker palsu!,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-142,"Aman banget transaksi QRIS statis di Apotek Sehat, sesuai nominal.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-114,"Transaksi selesai, cuma agak bingung sama tampilan konfirmasinya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-208,Masih bingung apakah QRIS di meja Warung Bu Imas tadi sudah terverifikasi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-264,Bayar pakai QRIS di Kopi Kenangan Senja praktis dan aman.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-035,"Tadi buru-buru bayar di Warung Bu Imas, tolong cek apakah aman.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-020,"Nominal pas, tidak ada biaya tambahan saat scan QRIS.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-173,"Pelayanan kasir Kopi Kenangan Senja oke, scan QRIS hitungan detik.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-246,"Dikenakan surcharge ekstra saat transaksi QRIS di Kopi Kenangan Senja, merugikan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-027,"Pembayaran di Kedai Mie Aceh terlihat selesai, tapi bikin agak bingung.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-105,Belum yakin transaksi QRIS di Laundry Express tadi sudah masuk atau belum.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-230,"Dikenakan surcharge ekstra saat transaksi QRIS di Toko Berkah, merugikan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-013,"Pelayanan kasir Apotek Sehat oke, scan QRIS hitungan detik.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-122,Saya kurang memperhatikan nama merchant pas scan QRIS di Bakso Pak Kumis.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-123,"Pembayaran di Bengkel Jaya terlihat selesai, tapi bikin agak bingung.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-020,"Aplikasi langsung saya tutup setelah bayar, belum sempat lihat nama toko.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-069,"Agak ragu status pembayarannya tadi di Warung Bu Imas, mohon diverifikasi.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-026,"QRIS asli, stiker terpasang rapi di meja kasir Kedai Mie Aceh.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-064,Staf Bengkel Jaya menolak QRIS dengan alasan minimal belanja Rp30.000.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-170,"QRIS asli, stiker terpasang rapi di meja kasir Soto Cak Har.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-281,"Identitas merchant tidak cocok, malah muncul nama PT bodong.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-039,"Mantap, nama merchant di layar cocok dengan plang Kedai Mie Aceh.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-176,"Stiker QRIS terlindung akrilik bersih, proses bayar cepat.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-246,Transaksi QRIS sukses seketika di Kedai Mie Aceh.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-144,Staf Kedai Mie Aceh menolak QRIS dengan alasan minimal belanja Rp30.000.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-012,"Stiker QRIS mengelupas separuh, kamera HP tidak bisa fokus.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-082,Nama penerima di layar HP beda jauh dengan plang Warung Bu Imas.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-165,"Penipuan stiker timpaan di meja kasir Soto Cak Har, nama rekening pribadi!",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-155,"Lancar jaya bayar QRIS di Warung Bu Imas, tidak ada potongan.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-002,"Transaksi selesai, cuma agak bingung sama tampilan konfirmasinya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-238,"Notifikasi di GoPay muncul sekilas saja, lupa baca detailnya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-018,Scan QRIS cepat dan struk langsung masuk.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-128,"Stiker QRIS terlindung akrilik bersih, proses bayar cepat.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-037,"Agak ragu status pembayarannya tadi di Laundry Express, mohon diverifikasi.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-256,"Stiker QRIS terlindung akrilik bersih, proses bayar cepat.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-120,"Barcode QRIS di Laundry Express buram kena minyak, scanner gagal baca.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-254,"Mencurigakan, scan QRIS di Martabak 88 malah mengarah ke e-wallet pribadi.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-191,Tidak ada masalah saat scan QRIS di Kedai Mie Aceh.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-116,"Nominal pas, tidak ada biaya tambahan saat scan QRIS.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-251,"Pembayaran di Kopi Kenangan Senja terlihat selesai, tapi bikin agak bingung.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-181,Barcode QRIS bersih dan langsung terbaca di OVO.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-016,Masih bingung apakah QRIS di meja Bengkel Jaya tadi sudah terverifikasi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-087,Kasir Soto Cak Har judes dan menolak pembayaran pakai QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-046,"Mencurigakan, scan QRIS di Soto Cak Har malah mengarah ke e-wallet pribadi.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-057,"Identitas merchant tidak cocok, malah muncul nama PT bodong.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-025,"Identitas merchant tidak cocok, malah muncul nama PT bodong.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-123,Harga dinaikkan sepihak oleh kasir Soto Cak Har karena bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-232,Tadi ada tampilan yang agak aneh setelah scan di Bengkel Jaya.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-272,Staf Toko Berkah menolak QRIS dengan alasan minimal belanja Rp30.000.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-046,"Aman banget transaksi QRIS statis di Apotek Sehat, sesuai nominal.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-207,Saldo terpotong tapi kasir Laundry Express bilang uang belum masuk.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-158,"Aman banget transaksi QRIS statis di Warung Bu Imas, sesuai nominal.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-073,"Identitas merchant tidak cocok, malah muncul nama PT bodong.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-172,"Bukti transfer QRIS langsung keluar di BCA Mobile, mantap.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-017,"Pembayaran QRIS lancar, nama toko Soto Cak Har sesuai.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-226,"Transaksi selesai, cuma agak bingung sama tampilan konfirmasinya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-049,"Pembayaran QRIS lancar, nama toko Apotek Sehat sesuai.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-260,"Stiker QRIS di Kopi Kenangan Senja sobek dan pudar, susah banget discan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-152,"Barcode QRIS di Laundry Express buram kena minyak, scanner gagal baca.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-230,Suara kasir Soto Cak Har kurang jelas pas saya scan QRIS tadi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-026,Awas ada stiker tempelan menutupi QRIS resmi di Laundry Express.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-195,"Tadi buru-buru bayar di Apotek Sehat, tolong cek apakah aman.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-284,"Bukti transfer QRIS langsung keluar di GoPay, mantap.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-030,"Mencurigakan, scan QRIS di Soto Cak Har malah mengarah ke e-wallet pribadi.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-226,Scan QRIS cepat dan struk langsung masuk.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-027,"Lancar jaya bayar QRIS di Soto Cak Har, tidak ada potongan.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-104,"Barcode QRIS di Apotek Sehat buram kena minyak, scanner gagal baca.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-152,Tadi ada tampilan yang agak aneh setelah scan di Soto Cak Har.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-079,Antrean ramai jadi tidak sempat periksa nama penerima QRIS.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-230,Transaksi QRIS sukses seketika di Soto Cak Har.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-038,Transaksi QRIS sukses seketika di Soto Cak Har.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-255,Saldo terpotong tapi kasir Martabak 88 bilang uang belum masuk.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-089,Belum yakin transaksi QRIS di Laundry Express tadi sudah masuk atau belum.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-184,Tadi ada tampilan yang agak aneh setelah scan di Kopi Kenangan Senja.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-257,Hati-hati stiker QRIS di Kedai Mie Aceh ditempel stiker palsu!,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-159,Saldo terpotong tapi kasir Toko Berkah bilang uang belum masuk.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-059,Harga dinaikkan sepihak oleh kasir Laundry Express karena bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-195,"Kasir ramah, proses bayar QRIS aman tanpa kendala.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-161,Hati-hati stiker QRIS di Toko Berkah ditempel stiker palsu!,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-170,Awas ada stiker tempelan menutupi QRIS resmi di Kedai Mie Aceh.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-218,Saya kurang memperhatikan nama merchant pas scan QRIS di Kopi Kenangan Senja.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-259,Kasir Martabak 88 minta biaya tambahan Rp2.000 kalau bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-145,Hati-hati stiker QRIS di Toko Berkah ditempel stiker palsu!,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-258,Nama penerima di layar HP beda jauh dengan plang Bengkel Jaya.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-163,"Kasir ramah, proses bayar QRIS aman tanpa kendala.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-102,"Dikenakan surcharge ekstra saat transaksi QRIS di Martabak 88, merugikan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-153,Notifikasi uang masuk langsung bunyi di soundbox kasir.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-171,Harga dinaikkan sepihak oleh kasir Martabak 88 karena bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-052,"Stiker QRIS di Martabak 88 sobek dan pudar, susah banget discan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-206,"Mencurigakan, scan QRIS di Martabak 88 malah mengarah ke e-wallet pribadi.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-112,"Stiker QRIS terlindung akrilik bersih, proses bayar cepat.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-227,"Kasir ramah, proses bayar QRIS aman tanpa kendala.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-027,Harga dinaikkan sepihak oleh kasir Apotek Sehat karena bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-104,Bayar pakai QRIS di Kedai Mie Aceh praktis dan aman.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-136,Tadi ada tampilan yang agak aneh setelah scan di Toko Berkah.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-134,Suara kasir Bengkel Jaya kurang jelas pas saya scan QRIS tadi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-120,Bayar pakai QRIS di Toko Berkah praktis dan aman.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-054,Transaksi QRIS sukses seketika di Apotek Sehat.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-152,Bayar pakai QRIS di Laundry Express praktis dan aman.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-118,Suara kasir Soto Cak Har kurang jelas pas saya scan QRIS tadi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-238,"Mencurigakan, scan QRIS di Warung Bu Imas malah mengarah ke e-wallet pribadi.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-208,"Stiker QRIS terlindung akrilik bersih, proses bayar cepat.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-154,Awas ada stiker tempelan menutupi QRIS resmi di Bengkel Jaya.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-089,"Identitas merchant tidak cocok, malah muncul nama PT bodong.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-009,Notifikasi uang masuk langsung bunyi di soundbox kasir.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-126,"Mencurigakan, scan QRIS di Warung Bu Imas malah mengarah ke e-wallet pribadi.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-037,Barcode QRIS bersih dan langsung terbaca di ShopeePay.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-167,"Struk digital belum sempat saya baca, tapi saldo sudah terpotong.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-254,"Aman banget transaksi QRIS statis di Martabak 88, sesuai nominal.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-018,"Transaksi selesai, cuma agak bingung sama tampilan konfirmasinya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-236,"Stiker QRIS mengelupas separuh, kamera HP tidak bisa fokus.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-286,"Notifikasi di BCA Mobile muncul sekilas saja, lupa baca detailnya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-044,"Stiker QRIS mengelupas separuh, kamera HP tidak bisa fokus.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-078,"Mencurigakan, scan QRIS di Soto Cak Har malah mengarah ke e-wallet pribadi.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-263,"Mantap, nama merchant di layar cocok dengan plang Bakso Pak Kumis.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-012,Tolong bantu cek transaksi QRIS saya barusan di Bengkel Jaya ya.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-129,"Sudah scan QRIS di Apotek Sehat, tapi lupa cek detail struknya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-151,"Mantap, nama merchant di layar cocok dengan plang Apotek Sehat.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-122,Awas ada stiker tempelan menutupi QRIS resmi di Kopi Kenangan Senja.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-189,"Pelayanan kasir Laundry Express buruk, memaksa bayar tunai saja.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-265,Belum yakin transaksi QRIS di Laundry Express tadi sudah masuk atau belum.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-203,"Pembayaran di Soto Cak Har terlihat selesai, tapi bikin agak bingung.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-148,"Nominal pas, tidak ada biaya tambahan saat scan QRIS.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-147,"Kasir ramah, proses bayar QRIS aman tanpa kendala.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-054,"Dikenakan surcharge ekstra saat transaksi QRIS di Soto Cak Har, merugikan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-226,Nama penerima di layar HP beda jauh dengan plang Soto Cak Har.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-069,"Penipuan stiker timpaan di meja kasir Martabak 88, nama rekening pribadi!",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-063,Antrean ramai jadi tidak sempat periksa nama penerima QRIS.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-178,"Transaksi selesai, cuma agak bingung sama tampilan konfirmasinya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-040,Tadi ada tampilan yang agak aneh setelah scan di Warung Bu Imas.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-187,"Lancar jaya bayar QRIS di Bengkel Jaya, tidak ada potongan.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-124,"Bukti transfer QRIS langsung keluar di BCA Mobile, mantap.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-160,Staf Bakso Pak Kumis menolak QRIS dengan alasan minimal belanja Rp30.000.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-037,"Penipuan stiker timpaan di meja kasir Soto Cak Har, nama rekening pribadi!",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-144,"Stiker QRIS terlindung akrilik bersih, proses bayar cepat.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-249,"Identitas merchant tidak cocok, malah muncul nama PT bodong.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-198,Transaksi QRIS sukses seketika di Warung Bu Imas.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-038,"Dikenakan surcharge ekstra saat transaksi QRIS di Bakso Pak Kumis, merugikan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-280,Bayar pakai QRIS di Soto Cak Har praktis dan aman.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-008,Tadi ada tampilan yang agak aneh setelah scan di Warung Bu Imas.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-115,"Tadi buru-buru bayar di Martabak 88, tolong cek apakah aman.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-123,"Lancar jaya bayar QRIS di Bakso Pak Kumis, tidak ada potongan.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-184,Bayar pakai QRIS di Kopi Kenangan Senja praktis dan aman.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-203,"Lancar jaya bayar QRIS di Toko Berkah, tidak ada potongan.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-153,Belum yakin transaksi QRIS di Warung Bu Imas tadi sudah masuk atau belum.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-247,"Mantap, nama merchant di layar cocok dengan plang Laundry Express.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-130,"Transaksi selesai, cuma agak bingung sama tampilan konfirmasinya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-188,"Stiker QRIS mengelupas separuh, kamera HP tidak bisa fokus.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-130,Scan QRIS cepat dan struk langsung masuk.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-066,Nama penerima di layar HP beda jauh dengan plang Soto Cak Har.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-117,"Agak ragu status pembayarannya tadi di Laundry Express, mohon diverifikasi.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-106,Awas ada stiker tempelan menutupi QRIS resmi di Martabak 88.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-095,Saldo terpotong tapi kasir Martabak 88 bilang uang belum masuk.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-210,Nama penerima di layar HP beda jauh dengan plang Warung Bu Imas.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-220,"Bukti transfer QRIS langsung keluar di DANA, mantap.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-070,"Dikenakan surcharge ekstra saat transaksi QRIS di Toko Berkah, merugikan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-212,"Stiker QRIS di Toko Berkah sobek dan pudar, susah banget discan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-080,Staf Martabak 88 menolak QRIS dengan alasan minimal belanja Rp30.000.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-215,Kasir Bakso Pak Kumis judes dan menolak pembayaran pakai QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-053,"Penipuan stiker timpaan di meja kasir Apotek Sehat, nama rekening pribadi!",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-151,Kasir Martabak 88 judes dan menolak pembayaran pakai QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-088,"Barcode QRIS di Bakso Pak Kumis buram kena minyak, scanner gagal baca.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-101,"Agak ragu status pembayarannya tadi di Bengkel Jaya, mohon diverifikasi.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-261,"Penipuan stiker timpaan di meja kasir Kedai Mie Aceh, nama rekening pribadi!",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-224,Masih bingung apakah QRIS di meja Kedai Mie Aceh tadi sudah terverifikasi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-268,"Bukti transfer QRIS langsung keluar di DANA, mantap.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-136,"Barcode QRIS di Kedai Mie Aceh buram kena minyak, scanner gagal baca.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-156,Tolong bantu cek transaksi QRIS saya barusan di Toko Berkah ya.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-211,"Tadi buru-buru bayar di Kedai Mie Aceh, tolong cek apakah aman.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-113,"Pembayaran QRIS lancar, nama toko Martabak 88 sesuai.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-233,Notifikasi uang masuk langsung bunyi di soundbox kasir.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-175,Saldo terpotong tapi kasir Kedai Mie Aceh bilang uang belum masuk.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-036,"Stiker QRIS di Martabak 88 sobek dan pudar, susah banget discan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-088,Tadi ada tampilan yang agak aneh setelah scan di Laundry Express.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-270,"Mencurigakan, scan QRIS di Laundry Express malah mengarah ke e-wallet pribadi.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-234,"QRIS asli, stiker terpasang rapi di meja kasir Kedai Mie Aceh.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-107,Harga dinaikkan sepihak oleh kasir Martabak 88 karena bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-032,Masih bingung apakah QRIS di meja Bakso Pak Kumis tadi sudah terverifikasi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-077,"Pelayanan kasir Martabak 88 buruk, memaksa bayar tunai saja.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-125,Tadi sempat ragu waktu konfirmasi nominal QRIS di Toko Berkah.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-266,Awas ada stiker tempelan menutupi QRIS resmi di Toko Berkah.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-073,Belum yakin transaksi QRIS di Kopi Kenangan Senja tadi sudah masuk atau belum.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-259,"Kasir ramah, proses bayar QRIS aman tanpa kendala.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-056,"Barcode QRIS di Kedai Mie Aceh buram kena minyak, scanner gagal baca.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-061,"Pelayanan kasir Soto Cak Har buruk, memaksa bayar tunai saja.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-283,"Lancar jaya bayar QRIS di Apotek Sehat, tidak ada potongan.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-091,"Pembayaran di Bakso Pak Kumis terlihat selesai, tapi bikin agak bingung.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-099,"Tadi buru-buru bayar di Kopi Kenangan Senja, tolong cek apakah aman.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-225,"Pembayaran QRIS lancar, nama toko Kopi Kenangan Senja sesuai.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-244,"Stiker QRIS di Kedai Mie Aceh sobek dan pudar, susah banget discan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-132,"Stiker QRIS di Kedai Mie Aceh sobek dan pudar, susah banget discan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-187,"Pembayaran di Soto Cak Har terlihat selesai, tapi bikin agak bingung.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-062,"Notifikasi di OVO muncul sekilas saja, lupa baca detailnya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-220,Tolong bantu cek transaksi QRIS saya barusan di Toko Berkah ya.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-068,"Stiker QRIS di Soto Cak Har sobek dan pudar, susah banget discan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-275,Kasir Laundry Express minta biaya tambahan Rp2.000 kalau bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-224,Staf Laundry Express menolak QRIS dengan alasan minimal belanja Rp30.000.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-203,Harga dinaikkan sepihak oleh kasir Toko Berkah karena bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-048,Staf Warung Bu Imas menolak QRIS dengan alasan minimal belanja Rp30.000.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-162,Nama penerima di layar HP beda jauh dengan plang Bakso Pak Kumis.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-074,Awas ada stiker tempelan menutupi QRIS resmi di Bakso Pak Kumis.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-196,"Stiker QRIS di Kopi Kenangan Senja sobek dan pudar, susah banget discan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-271,Antrean ramai jadi tidak sempat periksa nama penerima QRIS.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-248,"Barcode QRIS di Martabak 88 buram kena minyak, scanner gagal baca.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-006,"Dikenakan surcharge ekstra saat transaksi QRIS di Bengkel Jaya, merugikan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-086,Transaksi QRIS sukses seketika di Martabak 88.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-243,"Kasir ramah, proses bayar QRIS aman tanpa kendala.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-160,"Stiker QRIS terlindung akrilik bersih, proses bayar cepat.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-239,Antrean ramai jadi tidak sempat periksa nama penerima QRIS.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-036,"Nominal pas, tidak ada biaya tambahan saat scan QRIS.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-255,Antrean ramai jadi tidak sempat periksa nama penerima QRIS.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-171,"Lancar jaya bayar QRIS di Martabak 88, tidak ada potongan.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-083,Kasir Bengkel Jaya minta biaya tambahan Rp2.000 kalau bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-164,"Stiker QRIS di Bakso Pak Kumis sobek dan pudar, susah banget discan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-156,"Stiker QRIS mengelupas separuh, kamera HP tidak bisa fokus.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-237,"Pelayanan kasir Bakso Pak Kumis buruk, memaksa bayar tunai saja.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-096,"Stiker QRIS terlindung akrilik bersih, proses bayar cepat.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-278,Suara kasir Bakso Pak Kumis kurang jelas pas saya scan QRIS tadi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-241,"Pembayaran QRIS lancar, nama toko Warung Bu Imas sesuai.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-003,Kasir Martabak 88 minta biaya tambahan Rp2.000 kalau bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-119,Kasir Martabak 88 judes dan menolak pembayaran pakai QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-175,Antrean ramai jadi tidak sempat periksa nama penerima QRIS.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-268,Tolong bantu cek transaksi QRIS saya barusan di Toko Berkah ya.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-181,"Penipuan stiker timpaan di meja kasir Laundry Express, nama rekening pribadi!",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-207,Tidak ada masalah saat scan QRIS di Kopi Kenangan Senja.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-107,"Pembayaran di Kedai Mie Aceh terlihat selesai, tapi bikin agak bingung.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-112,Masih bingung apakah QRIS di meja Warung Bu Imas tadi sudah terverifikasi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-157,"Pelayanan kasir Bengkel Jaya buruk, memaksa bayar tunai saja.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-218,"QRIS asli, stiker terpasang rapi di meja kasir Laundry Express.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-005,Barcode QRIS bersih dan langsung terbaca di GoPay.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-071,Kasir Kopi Kenangan Senja judes dan menolak pembayaran pakai QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-197,"Penipuan stiker timpaan di meja kasir Laundry Express, nama rekening pribadi!",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-041,"Identitas merchant tidak cocok, malah muncul nama PT bodong.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-261,"Agak ragu status pembayarannya tadi di Martabak 88, mohon diverifikasi.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-112,Staf Laundry Express menolak QRIS dengan alasan minimal belanja Rp30.000.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-099,"Kasir ramah, proses bayar QRIS aman tanpa kendala.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-002,Nama penerima di layar HP beda jauh dengan plang Toko Berkah.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-121,Belum yakin transaksi QRIS di Apotek Sehat tadi sudah masuk atau belum.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-217,Belum yakin transaksi QRIS di Toko Berkah tadi sudah masuk atau belum.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-048,"Stiker QRIS terlindung akrilik bersih, proses bayar cepat.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-033,"Pembayaran QRIS lancar, nama toko Kedai Mie Aceh sesuai.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-201,Notifikasi uang masuk langsung bunyi di soundbox kasir.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-135,"Mantap, nama merchant di layar cocok dengan plang Apotek Sehat.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-028,"Bukti transfer QRIS langsung keluar di OVO, mantap.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-183,Kasir Toko Berkah judes dan menolak pembayaran pakai QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-231,"Mantap, nama merchant di layar cocok dengan plang Apotek Sehat.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-204,Tolong bantu cek transaksi QRIS saya barusan di Bakso Pak Kumis ya.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-093,Tadi sempat ragu waktu konfirmasi nominal QRIS di Bengkel Jaya.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-003,"Tadi buru-buru bayar di Kopi Kenangan Senja, tolong cek apakah aman.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-133,"Agak ragu status pembayarannya tadi di Bakso Pak Kumis, mohon diverifikasi.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-103,Kasir Toko Berkah judes dan menolak pembayaran pakai QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-106,Saya kurang memperhatikan nama merchant pas scan QRIS di Martabak 88.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-021,"Penipuan stiker timpaan di meja kasir Apotek Sehat, nama rekening pribadi!",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-213,"Agak ragu status pembayarannya tadi di Warung Bu Imas, mohon diverifikasi.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-139,"Lancar jaya bayar QRIS di Kedai Mie Aceh, tidak ada potongan.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-063,Tidak ada masalah saat scan QRIS di Kopi Kenangan Senja.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-186,Saya kurang memperhatikan nama merchant pas scan QRIS di Laundry Express.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-076,"Stiker QRIS mengelupas separuh, kamera HP tidak bisa fokus.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-129,"Pembayaran QRIS lancar, nama toko Martabak 88 sesuai.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-265,"Identitas merchant tidak cocok, malah muncul nama PT bodong.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-235,"Pembayaran di Apotek Sehat terlihat selesai, tapi bikin agak bingung.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-065,"Pembayaran QRIS lancar, nama toko Bakso Pak Kumis sesuai.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-015,Tidak ada masalah saat scan QRIS di Warung Bu Imas.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-157,"Pelayanan kasir Bengkel Jaya oke, scan QRIS hitungan detik.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-041,Notifikasi uang masuk langsung bunyi di soundbox kasir.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-207,Antrean ramai jadi tidak sempat periksa nama penerima QRIS.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-094,"Notifikasi di GoPay muncul sekilas saja, lupa baca detailnya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-188,"Bukti transfer QRIS langsung keluar di OVO, mantap.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-217,Notifikasi uang masuk langsung bunyi di soundbox kasir.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-053,Barcode QRIS bersih dan langsung terbaca di DANA.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-052,"Aplikasi langsung saya tutup setelah bayar, belum sempat lihat nama toko.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-177,Hati-hati stiker QRIS di Bakso Pak Kumis ditempel stiker palsu!,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-148,"Stiker QRIS di Kedai Mie Aceh sobek dan pudar, susah banget discan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-153,"Identitas merchant tidak cocok, malah muncul nama PT bodong.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-010,Saya kurang memperhatikan nama merchant pas scan QRIS di Toko Berkah.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-130,Nama penerima di layar HP beda jauh dengan plang Warung Bu Imas.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-252,"Bukti transfer QRIS langsung keluar di GoPay, mantap.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-155,Harga dinaikkan sepihak oleh kasir Bakso Pak Kumis karena bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-176,Masih bingung apakah QRIS di meja Bakso Pak Kumis tadi sudah terverifikasi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-170,Saya kurang memperhatikan nama merchant pas scan QRIS di Bengkel Jaya.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-284,"Stiker QRIS mengelupas separuh, kamera HP tidak bisa fokus.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-270,"Aman banget transaksi QRIS statis di Laundry Express, sesuai nominal.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-202,"QRIS asli, stiker terpasang rapi di meja kasir Soto Cak Har.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-162,Scan QRIS cepat dan struk langsung masuk.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-270,"Notifikasi di BCA Mobile muncul sekilas saja, lupa baca detailnya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-158,"Mencurigakan, scan QRIS di Apotek Sehat malah mengarah ke e-wallet pribadi.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-116,"Aplikasi langsung saya tutup setelah bayar, belum sempat lihat nama toko.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-131,Kasir Bakso Pak Kumis minta biaya tambahan Rp2.000 kalau bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-191,Antrean ramai jadi tidak sempat periksa nama penerima QRIS.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-200,"Barcode QRIS di Warung Bu Imas buram kena minyak, scanner gagal baca.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-106,"QRIS asli, stiker terpasang rapi di meja kasir Martabak 88.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-280,Tadi ada tampilan yang agak aneh setelah scan di Warung Bu Imas.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-104,Tadi ada tampilan yang agak aneh setelah scan di Toko Berkah.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-002,Scan QRIS cepat dan struk langsung masuk.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-232,"Barcode QRIS di Kopi Kenangan Senja buram kena minyak, scanner gagal baca.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-276,"Aplikasi langsung saya tutup setelah bayar, belum sempat lihat nama toko.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-081,"Pembayaran QRIS lancar, nama toko Bengkel Jaya sesuai.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-206,"Aman banget transaksi QRIS statis di Kedai Mie Aceh, sesuai nominal.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-035,"Kasir ramah, proses bayar QRIS aman tanpa kendala.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-204,"Stiker QRIS mengelupas separuh, kamera HP tidak bisa fokus.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-223,Antrean ramai jadi tidak sempat periksa nama penerima QRIS.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-142,"Notifikasi di DANA muncul sekilas saja, lupa baca detailnya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-169,Belum yakin transaksi QRIS di Apotek Sehat tadi sudah masuk atau belum.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-081,"Sudah scan QRIS di Laundry Express, tapi lupa cek detail struknya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-092,"Bukti transfer QRIS langsung keluar di GoPay, mantap.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-054,Suara kasir Laundry Express kurang jelas pas saya scan QRIS tadi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-279,"Struk digital belum sempat saya baca, tapi saldo sudah terpotong.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-060,Tolong bantu cek transaksi QRIS saya barusan di Apotek Sehat ya.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-205,"Pelayanan kasir Soto Cak Har buruk, memaksa bayar tunai saja.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-242,Scan QRIS cepat dan struk langsung masuk.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-014,"Aman banget transaksi QRIS statis di Laundry Express, sesuai nominal.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-030,"Notifikasi di ShopeePay muncul sekilas saja, lupa baca detailnya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-029,"Pelayanan kasir Apotek Sehat buruk, memaksa bayar tunai saja.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-102,Suara kasir Soto Cak Har kurang jelas pas saya scan QRIS tadi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-274,Scan QRIS cepat dan struk langsung masuk.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-167,"Mantap, nama merchant di layar cocok dengan plang Bakso Pak Kumis.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-280,"Barcode QRIS di Martabak 88 buram kena minyak, scanner gagal baca.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-075,Harga dinaikkan sepihak oleh kasir Soto Cak Har karena bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-199,"Struk digital belum sempat saya baca, tapi saldo sudah terpotong.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-269,"Pelayanan kasir Laundry Express buruk, memaksa bayar tunai saja.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-219,"Pembayaran di Bakso Pak Kumis terlihat selesai, tapi bikin agak bingung.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-244,"Nominal pas, tidak ada biaya tambahan saat scan QRIS.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-281,Belum yakin transaksi QRIS di Bengkel Jaya tadi sudah masuk atau belum.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-277,"Agak ragu status pembayarannya tadi di Toko Berkah, mohon diverifikasi.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-115,Kasir Laundry Express minta biaya tambahan Rp2.000 kalau bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-190,"Aman banget transaksi QRIS statis di Soto Cak Har, sesuai nominal.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-211,Kasir Kedai Mie Aceh minta biaya tambahan Rp2.000 kalau bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEG-128,Staf Martabak 88 menolak QRIS dengan alasan minimal belanja Rp30.000.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-190,"Notifikasi di GoPay muncul sekilas saja, lupa baca detailnya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-110,"Mencurigakan, scan QRIS di Toko Berkah malah mengarah ke e-wallet pribadi.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-225,"Sudah scan QRIS di Martabak 88, tapi lupa cek detail struknya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-059,"Lancar jaya bayar QRIS di Martabak 88, tidak ada potongan.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-189,Tadi sempat ragu waktu konfirmasi nominal QRIS di Soto Cak Har.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-275,"Tadi buru-buru bayar di Bakso Pak Kumis, tolong cek apakah aman.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-176,Staf Martabak 88 menolak QRIS dengan alasan minimal belanja Rp30.000.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-253,"Pelayanan kasir Martabak 88 oke, scan QRIS hitungan detik.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-022,Transaksi QRIS sukses seketika di Laundry Express.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-028,Tolong bantu cek transaksi QRIS saya barusan di Kopi Kenangan Senja ya.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-174,"Notifikasi di BCA Mobile muncul sekilas saja, lupa baca detailnya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-161,"Pembayaran QRIS lancar, nama toko Kedai Mie Aceh sesuai.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-277,Barcode QRIS bersih dan langsung terbaca di ShopeePay.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-192,"Stiker QRIS terlindung akrilik bersih, proses bayar cepat.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-100,"Aplikasi langsung saya tutup setelah bayar, belum sempat lihat nama toko.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-234,Awas ada stiker tempelan menutupi QRIS resmi di Apotek Sehat.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-128,Masih bingung apakah QRIS di meja Bakso Pak Kumis tadi sudah terverifikasi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-206,"Notifikasi di BCA Mobile muncul sekilas saja, lupa baca detailnya.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-058,Saya kurang memperhatikan nama merchant pas scan QRIS di Warung Bu Imas.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-198,"Dikenakan surcharge ekstra saat transaksi QRIS di Bakso Pak Kumis, merugikan.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-NEU-023,"Struk digital belum sempat saya baca, tapi saldo sudah terpotong.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEG-090,Awas ada stiker tempelan menutupi QRIS resmi di Warung Bu Imas.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-131,"Kasir ramah, proses bayar QRIS aman tanpa kendala.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-092,"Stiker QRIS mengelupas separuh, kamera HP tidak bisa fokus.",SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-100,"Nominal pas, tidak ada biaya tambahan saat scan QRIS.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-087,"Struk digital belum sempat saya baca, tapi saldo sudah terpotong.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-088,Bayar pakai QRIS di Martabak 88 praktis dan aman.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-173,Tadi sempat ragu waktu konfirmasi nominal QRIS di Bengkel Jaya.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-NEU-045,Tadi sempat ragu waktu konfirmasi nominal QRIS di Apotek Sehat.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-215,"Mantap, nama merchant di layar cocok dengan plang Apotek Sehat.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-181,"Agak ragu status pembayarannya tadi di Kedai Mie Aceh, mohon diverifikasi.",SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-122,"QRIS asli, stiker terpasang rapi di meja kasir Kedai Mie Aceh.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-043,Harga dinaikkan sepihak oleh kasir Bakso Pak Kumis karena bayar QRIS.,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-021,Barcode QRIS bersih dan langsung terbaca di OVO.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEG-129,Hati-hati stiker QRIS di Kopi Kenangan Senja ditempel stiker palsu!,SHORT_FEEDBACK,HIGH,NEGATIVE,STATIC
+SHORT-POS-072,Bayar pakai QRIS di Bengkel Jaya praktis dan aman.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-107,"Lancar jaya bayar QRIS di Laundry Express, tidak ada potongan.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-POS-271,Tidak ada masalah saat scan QRIS di Martabak 88.,SHORT_FEEDBACK,LOW,POSITIVE,STATIC
+SHORT-NEU-150,Suara kasir Soto Cak Har kurang jelas pas saya scan QRIS tadi.,SHORT_FEEDBACK,MEDIUM,NEUTRAL,STATIC
+SHORT-POS-103,"Mantap, nama merchant di layar cocok dengan plang Bengkel Jaya.",SHORT_FEEDBACK,LOW,POSITIVE,STATIC
