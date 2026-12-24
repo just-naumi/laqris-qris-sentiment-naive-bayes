@@ -5,7 +5,7 @@
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white)](https://jupyter.org/)
 [![Telkom University](https://img.shields.io/badge/Universitas%20Telkom-Kecerdasan%20Buatan-C8102E?style=flat-square)](https://telkomuniversity.ac.id/)
 
-Repositori ini berisi implementasi lengkap **Tugas Besar Kecerdasan Buatan (`ACK3BAB3`)** untuk mengklasifikasikan sentimen *feedback* pengguna **QRIS** ke dalam tiga kelas (**`POSITIVE`**, **`NEUTRAL`**, dan **`NEGATIVE`**) menggunakan algoritma **Multinomial Naïve Bayes** dengan perbandingan metode ekstraksi fitur **Bag of Words (BoW)** dan **TF-IDF**, sebagai informasi pendukung evaluasi reputasi *merchant* pada sistem **LaQris**.
+Repositori ini berisi implementasi lengkap **Tugas Besar Kecerdasan Buatan (`ACK3BAB3`)** untuk mengklasifikasikan sentimen *feedback* pengguna **QRIS** ke dalam tiga kelas (**`POSITIVE`**, **`NEUTRAL`**, dan **`NEGATIVE`**) menggunakan algoritma **Multinomial Naïve Bayes** dengan perbandingan metode ekstraksi fitur **Bag of Words (BoW)** dan **TF-IDF**, sebagai informasi pendukung evaluasi reputasi *merchant* pada sistem **LaQris**. Repositori ini juga menyertakan **aplikasi web demo lokal (`demo_app/`)** untuk mendemonstrasikan alur input *feedback* dan perhitungan prediksi secara interaktif.
 
 ---
 
@@ -43,14 +43,20 @@ laqris-qris-sentiment-naive-bayes/
 ├── dataset/
 │   ├── data_latih_80persen.csv                 # 3.426 sampel data latih (1.142 per kelas)
 │   └── data_uji_komentar_pendek_20persen.csv   # 858 sampel data uji komentar pendek (286 per kelas)
-├── assets/                                     # 7 grafik PNG asli hasil plt.savefig() langsung dari notebook
+├── demo_app/                                   # Aplikasi web demo lokal (Python stdlib + Scikit-learn)
+│   ├── app.py                                  # Server HTTP lokal & endpoint prediksi Multinomial NB
+│   ├── index.html                              # Antarmuka smartphone LaQris & panel analisis akademik
+│   └── run_demo.bat                            # Pintasan menjalankan demo di Windows
+├── assets/                                     # 7 grafik asli notebook (*_ipynb.png) & 2 tangkapan layar demo
 │   ├── distribusi_dataset_80_20_ipynb.png            # Visualisasi pembagian dataset 80:20
 │   ├── likelihood_kata_kunci_ipynb.png               # Visualisasi likelihood P(w|C) kata kunci dominan
 │   ├── confusion_matrix_bow_ipynb.png                # Confusion Matrix BoW + Multinomial NB
 │   ├── confusion_matrix_tfidf_ipynb.png              # Confusion Matrix TF-IDF + Multinomial NB
 │   ├── perbandingan_bow_tfidf_cv_ipynb.png           # Perbandingan metrik uji vs 5-Fold CV
 │   ├── recall_per_kelas_ipynb.png                    # Perbandingan recall per kelas BoW vs TF-IDF
-│   └── simulasi_reputasi_merchant_ipynb.png          # Grafik simulasi Indeks Sentimen Reputasi LaQris
+│   ├── simulasi_reputasi_merchant_ipynb.png          # Grafik simulasi Indeks Sentimen Reputasi LaQris
+│   ├── demo_aplikasi_form.png                        # Tangkapan layar tampilan form smartphone LaQris
+│   └── demo_aplikasi_prediksi.png                    # Tangkapan layar hasil prediksi & rincian Teorema Bayes
 ├── klasifikasi_sentimen_qris_naive_bayes.ipynb # Notebook utama (sudah disertai output eksekusi)
 ├── requirements.txt                            # Daftar dependensi Python
 ├── .gitignore
@@ -130,7 +136,7 @@ Vectorizer hanya di-*fit* pada data latih untuk mencegah *data leakage*, menghas
 
 ## Hasil Pengujian & Perbandingan
 
-> **Catatan Autentisitas Grafik:** Seluruh 7 gambar grafik pada `README.md` ini dan di folder `assets/` merupakan **output asli yang dihasilkan langsung oleh `klasifikasi_sentimen_qris_naive_bayes.ipynb`** (`plt.savefig(...)`, tanpa editan eksternal). Ketika notebook dijalankan ulang (*Run All*), seluruh grafik akan ter-generate ulang secara identik.
+> **Catatan Autentisitas Gambar:** Seluruh 7 gambar grafik evaluasi (`*_ipynb.png`) pada `README.md` ini dan di folder `assets/` merupakan **output asli yang dihasilkan langsung oleh `klasifikasi_sentimen_qris_naive_bayes.ipynb`** (`plt.savefig(...)`, tanpa editan eksternal). Ketika notebook dijalankan ulang (*Run All*), seluruh grafik tersebut akan ter-generate ulang secara identik. Adapun dua gambar `demo_aplikasi_*.png` merupakan tangkapan layar asli dari aplikasi web demo lokal (`demo_app/`).
 
 ### Skenario 1 — Bag of Words (BoW) + Multinomial Naïve Bayes
 - **Accuracy:** **`81,12%`** (`696` benar, `162` salah dari `858` data uji)
@@ -213,9 +219,33 @@ Ambang status heuristik:
 
 ---
 
+## Demo Aplikasi Web Lokal (`demo_app/`)
+
+Untuk mempermudah demonstrasi saat presentasi tugas besar, repositori ini menyediakan aplikasi web interaktif lokal pada folder **`demo_app/`** yang menjalankan model **Multinomial Naïve Bayes (`α = 1,0`)** murni menggunakan *library* standar Python (`ThreadingHTTPServer`) dan `scikit-learn` (tanpa instalasi *framework* web tambahan dan tanpa IndoBERT).
+
+### Fitur Utama Demo
+- **Replika Layar Smartphone LaQris:** Mengadaptasi tampilan halaman *feedback* LaQris asli (`Berikan Feedback` → `Hasil Analisis`), dilengkapi pilihan *merchant*, detail transaksi (NMID, kota, ID transaksi, status validitas), kolom ulasan, dan skenario uji cepat di luar bingkai layar ponsel.
+- **Panel Analisis Akademik:** Menyajikan perbandingan probabilitas posterior **TF-IDF + MNB** vs **BoW + MNB**, interpretasi singkat, tabel tahapan pra-pemrosesan (*case folding*, *cleaning*, tokenisasi, *stopword removal*), tabel rincian perhitungan Teorema Bayes (`log P(Y|C)`, `log P(C)`, skor log total, posterior), serta daftar kata kunci yang cocok pada kosakata data latih.
+- **Tab Evaluasi & Reputasi Merchant:** Menampilkan metrik pengujian 858 data uji, *Confusion Matrix* 3×3 kedua model, serta simulasi pembaruan langsung **Indeks Sentimen Reputasi Merchant** beserta riwayat ulasan dan tombol reset simulasi.
+- **Deteksi Otomatis Lokasi Dataset:** `demo_app/app.py` otomatis membaca dataset dari `dataset/data_latih_80persen.csv` dan `dataset/data_uji_komentar_pendek_20persen.csv` (maupun `qris_train_80pct.csv` dan `qris_test_short_20pct.csv` apabila dijalankan dari folder tugas lokal).
+
+| Tampilan Form Smartphone LaQris | Tampilan Hasil Analisis & Rincian Teorema Bayes |
+| :---: | :---: |
+| ![Tampilan Form Smartphone LaQris](assets/demo_aplikasi_form.png) | ![Tampilan Hasil Prediksi Demo LaQris](assets/demo_aplikasi_prediksi.png) |
+
+---
+
 ## Cara Menjalankan Proyek
 
-### A. Menjalankan di Lokal (Jupyter / VS Code)
+### A. Menjalankan Demo Aplikasi Web Lokal (`demo_app/`)
+Pastikan dependensi pada `requirements.txt` telah terpasang (`pip install -r requirements.txt`), kemudian jalankan salah satu cara berikut:
+```bash
+# Menggunakan perintah Python (Linux/macOS/Windows)
+python demo_app/app.py
+```
+Atau pada Windows, klik dua kali berkas **`demo_app/run_demo.bat`**. Server akan memilih port lokal yang tersedia secara otomatis (utama: **`http://127.0.0.1:5055`**) dan membuka browser.
+
+### B. Menjalankan di Lokal (Jupyter / VS Code)
 ```bash
 git clone https://github.com/just-naumi/laqris-qris-sentiment-naive-bayes.git
 cd laqris-qris-sentiment-naive-bayes
@@ -224,7 +254,7 @@ jupyter notebook klasifikasi_sentimen_qris_naive_bayes.ipynb
 ```
 Setelah terbuka, klik **Run All** — notebook akan otomatis membaca dataset dari folder `dataset/`, menampilkan seluruh tabel & grafik inline, serta menyimpan ulang ke-7 grafik PNG ke dalam folder `assets/`.
 
-### B. Menjalankan di Google Colab
+### C. Menjalankan di Google Colab
 1. Upload `klasifikasi_sentimen_qris_naive_bayes.ipynb` ke Google Colab.
 2. Buat folder `dataset/` pada panel Files Colab, lalu upload `data_latih_80persen.csv` dan `data_uji_komentar_pendek_20persen.csv` ke dalamnya.
 3. Pilih menu **Runtime → Run all**.

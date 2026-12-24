@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LaQris Feedback — Simulasi Klasifikasi Sentimen Multinomial Naive Bayes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    body { background: #f1f5f9; color: #0f172a; min-height: 100vh; }
+
+    /* Header Formal Akademik */
+    .topbar {
+      background: #ffffff;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .topbar-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 16px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .brand h1 { font-size: 1.08rem; font-weight: 800; color: #0f172a; letter-spacing: -0.02em; }
+    .brand p { font-size: 0.78rem; color: #64748b; margin-top: 3px; }
+    .meta-right {
+      display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+      font-size: 0.76rem; color: #475569; font-weight: 600;
+    }
+    .meta-tag {
+      padding: 6px 12px; border: 1px solid #cbd5e1; border-radius: 8px; background: #f8fafc; color: #0f172a;
+    }
+
+    /* Main Grid */
+    .workspace {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 26px 28px 40px;
+      display: grid;
+      grid-template-columns: 380px 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+    @media (max-width: 980px) {
+      .workspace { grid-template-columns: 1fr; justify-items: center; }
+      .right-col { width: 100%; }
+    }
+
+    /* Realistic Smartphone Mockup (Matching Authentic LaQris feedback.html) */
+    .left-col { display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 380px; }
+    .phone-shell {
+      width: 368px;
+      max-width: 100%;
+      background: #0f172a;
+      border-radius: 44px;
+      padding: 12px;
+      box-shadow: 0 24px 50px rgba(15, 23, 42, 0.16), 0 4px 12px rgba(15, 23, 42, 0.08);
+    }
+    .phone-screen {
+      background: #f8fafc;
+      border-radius: 34px;
+      overflow: hidden;
+      min-height: 676px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+    /* Smartphone Status Bar */
+    .status-bar {
+      background: #ffffff;
+      padding: 10px 22px 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .notch {
+      width: 82px; height: 22px; background: #0f172a; border-radius: 999px;
+    }
+    .status-right { font-size: 0.68rem; font-weight: 700; color: #334155; letter-spacing: 0.02em; }
+
+    /* Authentic LaQris Topbar (from feedback.html) */
+    .scan-topbar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 16px 14px;
+      border-bottom: 1px solid #f1f5f9;
+      background: #ffffff;
+    }
+    .btn-back {
+      width: 34px; height: 34px;
+      background: #f1f5f9; border: none; border-radius: 11px;
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer; color: #475569; flex-shrink: 0;
+    }
+    .btn-back:hover { background: #e2e8f0; color: #0f172a; }
+    .scan-topbar-title {
+      font-size: 1rem; font-weight: 800; color: #0f172a; letter-spacing: -0.2px;
+    }
+
+    .phone-body {
+      padding: 14px 14px 18px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Authentic Receipt Cards (exact feedback.html aesthetic) */
+    .receipt-card {
+      background: #ffffff;
+      border: 1px solid #f1f5f9;
+      border-radius: 16px;
+      padding: 6px 0;
+      margin-bottom: 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    }
+    .receipt-section-title {
+      font-size: 0.7rem; font-weight: 800; text-transform: uppercase;
+      letter-spacing: 0.06em; color: #94a3b8;
+      padding: 7px 14px 5px;
+    }
+    .receipt-row {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 8px 14px; border-bottom: 1px solid #f8fafc; gap: 10px;
+    }
+    .receipt-row:last-child { border-bottom: none; }
+    .receipt-label { font-size: 0.79rem; font-weight: 500; color: #64748b; flex-shrink: 0; }
+    .receipt-val { font-size: 0.8rem; font-weight: 700; color: #0f172a; text-align: right; word-break: break-word; }
+    .val-mono { font-family: 'Courier New', monospace; font-size: 0.75rem; }
+    .val-safe { color: #16a34a; }
+    .val-warn { color: #b45309; }
+    .val-danger { color: #e11d48; }
+    .val-blue { color: #0284c7; }
+
+    select.merchant-select {
+      font-size: 0.78rem; font-weight: 700; color: #16a34a;
+      border: none; background: transparent; text-align: right;
+      cursor: pointer; outline: none; max-width: 195px;
+      text-transform: uppercase;
+    }
+
+    .textarea-wrap { padding: 4px 12px 10px; }
+    .receipt-textarea {
+      width: 100%; min-height: 112px; resize: vertical;
+      background: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 12px;
+      padding: 11px 12px; font-size: 0.81rem; line-height: 1.5; color: #0f172a; outline: none;
+    }
+    .receipt-textarea:focus {
+      background: #ffffff; border-color: #0284c7;
+      box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.12);
+    }
+    .textarea-footer {
+      display: flex; justify-content: space-between; align-items: center;
+      margin-top: 6px; font-size: 0.69rem; color: #94a3b8;
+    }
+
+    /* Authentic LaQris Gradient Pill Buttons */
+    .btn-feedback-main {
+      width: 100%;
+      background: linear-gradient(135deg, #0284c7 0%, #2563eb 100%);
+      color: #ffffff; font-weight: 700; font-size: 0.88rem;
+      padding: 13px 16px; border-radius: 9999px; border: none; cursor: pointer;
+      box-shadow: 0 6px 16px rgba(2, 132, 199, 0.28);
+      margin-top: 4px; margin-bottom: 9px;
+      transition: transform 0.15s ease;
+    }
+    .btn-feedback-main:hover:not(:disabled) { transform: translateY(-1px); }
+    .btn-feedback-main:disabled { opacity: 0.65; cursor: not-allowed; }
+    .btn-secondary-action {
+      width: 100%; background: #f1f5f9; color: #475569;
+      font-weight: 700; font-size: 0.82rem; padding: 11px;
+      border-radius: 9999px; border: 1px solid #e2e8f0; cursor: pointer;
+    }
+    .btn-secondary-action:hover { background: #e2e8f0; color: #0f172a; }
+
+    /* Home Indicator */
+    .home-bar-wrap { padding: 10px 0 8px; background: #f8fafc; display: flex; justify-content: center; }
+    .home-bar { width: 118px; height: 4px; border-radius: 999px; background: #cbd5e1; }
+
+    /* Subtle demo controls below phone bezel */
+    .demo-helpers {
+      width: 368px; max-width: 100%; margin-top: 14px;
+      background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 12px 14px;
+    }
+    .demo-helpers-title {
+      font-size: 0.72rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.05em; color: #64748b; margin-bottom: 8px;
+    }
+    .helper-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+    .helper-btn {
+      font-size: 0.74rem; font-weight: 600; color: #334155;
+      background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;
+      padding: 7px 8px; cursor: pointer; text-align: center;
+    }
+    .helper-btn:hover { background: #e2e8f0; color: #0f172a; }
+    .helper-btn-wide { grid-column: span 2; background: #0f172a; color: #ffffff; border-color: #0f172a; }
+    .helper-btn-wide:hover { background: #1e293b; color: #ffffff; }
+    .record-toggle {
+      margin-top: 9px; font-size: 0.74rem; color: #475569;
+      display: flex; align-items: center; gap: 7px; cursor: pointer;
+    }
+
+    /* Right Academic Analysis Column */
+    .right-col { display: flex; flex-direction: column; gap: 18px; }
+    .toolbar-row {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; flex-wrap: wrap;
+    }
+    .segmented {
+      display: inline-flex; background: #ffffff; border: 1px solid #cbd5e1;
+      border-radius: 10px; padding: 3px;
+    }
+    .seg-btn {
+      border: none; background: transparent; color: #475569;
+      font-size: 0.78rem; font-weight: 700; padding: 7px 14px; border-radius: 7px; cursor: pointer;
+    }
+    .seg-btn.active { background: #0f172a; color: #ffffff; }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 22px 24px;
+    }
+    .card-kicker {
+      font-size: 0.7rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.06em; color: #64748b; margin-bottom: 4px;
+    }
+    .card-title { font-size: 1rem; font-weight: 800; color: #0f172a; margin-bottom: 14px; }
+
+    /* Clean Empty State */
+    .empty-box {
+      border: 1px dashed #cbd5e1; border-radius: 12px; padding: 26px 20px;
+      background: #f8fafc; color: #475569; font-size: 0.85rem; line-height: 1.55;
+    }
+
+    /* Verdict Summary */
+    .verdict-row {
+      display: flex; align-items: flex-end; justify-content: space-between;
+      padding-bottom: 16px; margin-bottom: 18px; border-bottom: 1px solid #e2e8f0; gap: 16px; flex-wrap: wrap;
+    }
+    .verdict-label { font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }
+    .verdict-sub { font-size: 0.8rem; color: #64748b; margin-top: 5px; }
+    .verdict-prob { font-size: 1.85rem; font-weight: 800; color: #0f172a; letter-spacing: -0.02em; text-align: right; line-height: 1.1; }
+    .actual-note {
+      margin-bottom: 14px; padding: 9px 12px; border-radius: 8px;
+      background: #f8fafc; border-left: 3px solid #0284c7;
+      font-size: 0.8rem; color: #334155;
+    }
+    .summary-sentence {
+      margin-top: 16px; padding: 12px 14px; border-radius: 10px;
+      background: #f8fafc; border: 1px solid #e2e8f0;
+      font-size: 0.83rem; line-height: 1.55; color: #334155;
+    }
+
+    /* Comparison Probability Bars */
+    .compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    @media (max-width: 720px) { .compare-grid { grid-template-columns: 1fr; } }
+    .compare-head {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 0.8rem; font-weight: 700; color: #0f172a;
+      padding-bottom: 8px; margin-bottom: 10px; border-bottom: 1.5px solid #e2e8f0;
+    }
+    .compare-head.is-active { border-bottom-color: #0284c7; }
+    .bar-row { margin-bottom: 9px; }
+    .bar-row:last-child { margin-bottom: 0; }
+    .bar-meta { display: flex; justify-content: space-between; font-size: 0.78rem; color: #334155; margin-bottom: 4px; font-weight: 600; }
+    .bar-track { height: 9px; background: #f1f5f9; border-radius: 999px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 999px; transition: width 0.3s ease; }
+    .bg-POSITIVE { background: #16a34a; }
+    .bg-NEUTRAL { background: #d97706; }
+    .bg-NEGATIVE { background: #dc2626; }
+
+    /* Clean Academic Tables */
+    table.tbl { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+    table.tbl th {
+      text-align: left; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.04em; color: #64748b; padding: 8px 10px;
+      border-bottom: 1.5px solid #0f172a;
+    }
+    table.tbl td {
+      padding: 8px 10px; border-bottom: 1px solid #e2e8f0;
+      color: #334155; vertical-align: top; line-height: 1.45;
+    }
+    table.tbl tr.row-active td { background: #f8fafc; font-weight: 700; color: #0f172a; }
+    .num { text-align: right !important; font-family: 'Courier New', monospace; white-space: nowrap; }
+    .caption { font-size: 0.75rem; color: #64748b; margin-top: 10px; line-height: 1.45; }
+
+    .token-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    .token-item {
+      font-size: 0.74rem; padding: 4px 10px; border-radius: 6px;
+      border: 1px solid #cbd5e1; background: #ffffff; color: #0f172a; font-weight: 600;
+    }
+    .token-item span { font-weight: 500; color: #64748b; }
+
+    /* Confusion Matrix */
+    .cm-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 16px; }
+    @media (max-width: 720px) { .cm-grid { grid-template-columns: 1fr; } }
+    .cm-tbl { width: 100%; border-collapse: collapse; text-align: center; font-size: 0.78rem; margin-top: 8px; }
+    .cm-tbl th { font-size: 0.7rem; color: #64748b; font-weight: 700; padding: 6px; }
+    .cm-tbl td.cell {
+      padding: 12px 6px; font-weight: 800; font-size: 0.92rem;
+      border: 3px solid #ffffff;
+    }
+
+    /* Merchant Reputation Gauge */
+    .rep-top {
+      display: flex; justify-content: space-between; align-items: baseline;
+      gap: 14px; flex-wrap: wrap; margin-bottom: 10px;
+    }
+    .rep-num { font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; }
+    .gauge-track {
+      position: relative; height: 12px; border-radius: 999px;
+      background: linear-gradient(90deg, #fecdd3 0%, #fecdd3 45%, #fde68a 45%, #fde68a 75%, #bbf7d0 75%, #bbf7d0 100%);
+      margin: 10px 0 6px;
+    }
+    .gauge-pin {
+      position: absolute; top: -4px; width: 4px; height: 20px;
+      background: #0f172a; border-radius: 2px; transform: translateX(-50%);
+      transition: left 0.3s ease;
+    }
+    .gauge-labels {
+      display: flex; justify-content: space-between; font-size: 0.7rem;
+      color: #64748b; font-weight: 600; margin-bottom: 14px;
+    }
+    .btn-link {
+      border: 1px solid #cbd5e1; background: #ffffff; color: #334155;
+      font-size: 0.74rem; font-weight: 600; padding: 5px 11px; border-radius: 7px; cursor: pointer;
+    }
+    .btn-link:hover { background: #f1f5f9; color: #0f172a; }
+    .d-none { display: none !important; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <h1>LaQris (Feedback) — Simulasi Klasifikasi Sentimen</h1>
+        <p>Tugas Besar Kecerdasan Buatan (ACK3BAB3) · Multinomial Naive Bayes (α = 1,0) · Bag of Words vs TF-IDF</p>
+      </div>
+      <div class="meta-right">
+        <span class="meta-tag" id="topStats">Memuat dataset...</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- KIRI: Replika Smartphone LaQris (Sesuai feedback.html) -->
+    <section class="left-col">
+      <div class="phone-shell">
+        <div class="phone-screen">
+          <div class="status-bar">
+            <span>9:41</span>
+            <div class="notch"></div>
+            <span class="status-right">5G  100%</span>
+          </div>
+
+          <div class="scan-topbar">
+            <button type="button" class="btn-back" onclick="showPhoneForm()" title="Kembali">
+              <svg width="17" height="17" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"/>
+              </svg>
+            </button>
+            <span class="scan-topbar-title" id="phoneTitle">Berikan Feedback</span>
+          </div>
+
+          <div class="phone-body">
+            <!-- Form Section (Identik dengan LaQris feedback.html) -->
+            <div id="phoneFormSection">
+              <div class="receipt-card">
+                <div class="receipt-section-title">Detail Transaksi</div>
+                <div class="receipt-row">
+                  <span class="receipt-label">Merchant</span>
+                  <select id="merchantSelect" class="merchant-select" onchange="syncMerchant()"></select>
+                </div>
+                <div class="receipt-row">
+                  <span class="receipt-label">NMID</span>
+                  <span class="receipt-val val-mono" id="lblNmid">-</span>
+                </div>
+                <div class="receipt-row">
+                  <span class="receipt-label">Kota</span>
+                  <span class="receipt-val" id="lblCity">-</span>
+                </div>
+                <div class="receipt-row">
+                  <span class="receipt-label">ID Transaksi</span>
+                  <span class="receipt-val val-mono" id="lblTxRef">LQ-TX-20261224</span>
+                </div>
+                <div class="receipt-row">
+                  <span class="receipt-label">Validitas Bukti</span>
+                  <span class="receipt-val val-safe">Terverifikasi</span>
+                </div>
+              </div>
+
+              <div class="receipt-card">
+                <div class="receipt-section-title">Ulasan Transaksi</div>
+                <div class="textarea-wrap">
+                  <textarea id="fbInput" class="receipt-textarea"
+                    placeholder="Ceritakan pengalaman atau kendala Anda saat bertransaksi..."></textarea>
+                  <div class="textarea-footer">
+                    <span id="charCount">0 karakter</span>
+                    <span style="font-weight:600; color:#0284c7;" id="phoneModelLabel">TF-IDF + Naive Bayes</span>
+                  </div>
+                </div>
+              </div>
+
+              <button type="button" class="btn-feedback-main" id="btnSubmit" onclick="handleSubmit()">
+                Kirim Feedback
+              </button>
+              <button type="button" class="btn-secondary-action" onclick="clearInput()">
+                Kosongkan
+              </button>
+            </div>
+
+            <!-- Result Section (Muncul di dalam layar smartphone seperti LaQris asli) -->
+            <div id="phoneResultSection" class="d-none">
+              <div class="receipt-card">
+                <div class="receipt-section-title">Hasil Analisis Sentimen</div>
+                <div class="receipt-row">
+                  <span class="receipt-label">Metode Aktif</span>
+                  <span class="receipt-val val-blue" id="pResModel">TF-IDF + MNB</span>
+                </div>
+                <div class="receipt-row">
+                  <span class="receipt-label">Sentimen</span>
+                  <span class="receipt-val" id="pResSent">-</span>
+                </div>
+                <div class="receipt-row">
+                  <span class="receipt-label">Probabilitas</span>
+                  <span class="receipt-val" id="pResProb">-</span>
+                </div>
+                <div class="receipt-row">
+                  <span class="receipt-label">Fitur Kosakata Cocok</span>
+                  <span class="receipt-val" id="pResTokens">-</span>
+                </div>
+              </div>
+
+              <div class="receipt-card">
+                <div class="receipt-section-title">Reputasi Toko</div>
+                <div class="receipt-row">
+                  <span class="receipt-label">Merchant</span>
+                  <span class="receipt-val" id="pResMerch">-</span>
+                </div>
+                <div class="receipt-row">
+                  <span class="receipt-label">Indeks Sebelumnya</span>
+                  <span class="receipt-val" id="pResPrev">-</span>
+                </div>
+                <div class="receipt-row">
+                  <span class="receipt-label">Indeks Terbaru</span>
+                  <span class="receipt-val" id="pResNew">-</span>
+                </div>
+                <div class="receipt-row">
+                  <span class="receipt-label">Status Toko</span>
+                  <span class="receipt-val" id="pResStatus">-</span>
+                </div>
+              </div>
+
+              <button type="button" class="btn-feedback-main" onclick="showPhoneForm()">
+                Kirim Ulasan Lainnya
+              </button>
+            </div>
+          </div>
+
+          <div class="home-bar-wrap"><div class="home-bar"></div></div>
+        </div>
+      </div>
+
+      <!-- Kontrol Pengujian di luar frame HP agar layar HP tetap autentik & bersih -->
+      <div class="demo-helpers">
+        <div class="demo-helpers-title">Skenario Uji Cepat</div>
+        <div class="helper-grid">
+          <button type="button" class="helper-btn" onclick="usePreset('pos')">Positif</button>
+          <button type="button" class="helper-btn" onclick="usePreset('neg')">Negatif (Stiker Palsu)</button>
+          <button type="button" class="helper-btn" onclick="usePreset('neu')">Netral (Ambigu)</button>
+          <button type="button" class="helper-btn" onclick="usePreset('hard')">Kasus Uji Unigram</button>
+          <button type="button" class="helper-btn helper-btn-wide" onclick="loadRandomTestSample()">
+            Ambil Sampel Acak dari Data Uji (858 Data)
+          </button>
+        </div>
+        <label class="record-toggle">
+          <input type="checkbox" id="chkRecord" checked>
+          <span>Perbarui indeks reputasi merchant saat menekan Kirim</span>
+        </label>
+      </div>
+    </section>
+
+    <!-- KANAN: Panel Penjelasan Akademik untuk Dosen -->
+    <section class="right-col">
+      <div class="toolbar-row">
+        <div class="segmented" role="tablist">
+          <button type="button" class="seg-btn active" id="tabResult" onclick="switchTab('result')">Hasil Prediksi</button>
+          <button type="button" class="seg-btn" id="tabEval" onclick="switchTab('eval')">Evaluasi &amp; Reputasi</button>
+        </div>
+        <div class="segmented">
+          <button type="button" class="seg-btn active" id="btnModelTfidf" onclick="setModel('tfidf')">TF-IDF + MNB</button>
+          <button type="button" class="seg-btn" id="btnModelBow" onclick="setModel('bow')">BoW + MNB</button>
+        </div>
+      </div>
+
+      <!-- TAB 1: HASIL PREDIKSI -->
+      <div id="viewResult" style="display:flex; flex-direction:column; gap:18px;">
+        <div class="card">
+          <div class="card-kicker">Ringkasan Klasifikasi</div>
+          <div class="card-title">Hasil Prediksi Model &amp; Perbandingan Probabilitas Posterior</div>
+
+          <div id="emptyState" class="empty-box">
+            Silakan ketik ulasan pengguna QRIS pada layar smartphone di sebelah kiri, pilih salah satu <strong>Skenario Uji Cepat</strong>, atau tekan <strong>Ambil Sampel Acak dari Data Uji</strong>. Hasil prediksi beserta perhitungan probabilitas kedua model akan ditampilkan di sini.
+          </div>
+
+          <div id="resultContent" class="d-none">
+            <div id="actualNote" class="actual-note d-none"></div>
+
+            <div class="verdict-row">
+              <div>
+                <div class="card-kicker" id="verdictModelLabel">Prediksi TF-IDF + Multinomial Naive Bayes</div>
+                <div class="verdict-label" id="verdictLabel">-</div>
+                <div class="verdict-sub" id="verdictSub">-</div>
+              </div>
+              <div>
+                <div class="card-kicker" style="text-align:right;">Probabilitas Posterior</div>
+                <div class="verdict-prob" id="verdictProb">0,00%</div>
+              </div>
+            </div>
+
+            <div class="compare-grid">
+              <div>
+                <div class="compare-head" id="headTfidf">
+                  <span>TF-IDF + Multinomial NB</span>
+                  <span id="tagTfidf">-</span>
+                </div>
+                <div id="barsTfidf"></div>
+              </div>
+              <div>
+                <div class="compare-head" id="headBow">
+                  <span>Bag of Words + Multinomial NB</span>
+                  <span id="tagBow">-</span>
+                </div>
+                <div id="barsBow"></div>
+              </div>
+            </div>
+
+            <div class="summary-sentence" id="summarySentence"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-kicker">Penjelasan Proses</div>
+          <div class="card-title">Pra-pemrosesan Teks &amp; Perhitungan Teorema Bayes</div>
+
+          <div id="traceEmpty" class="empty-box">
+            Rincian tahapan pra-pemrosesan dan skor log-probabilitas setiap kelas akan muncul setelah prediksi dijalankan.
+          </div>
+
+          <div id="traceContent" class="d-none">
+            <table class="tbl" id="tblPreproc" style="margin-bottom:18px;">
+              <thead>
+                <tr><th style="width:185px;">Tahapan</th><th>Hasil Keluaran</th></tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+
+            <table class="tbl" id="tblBayes">
+              <thead>
+                <tr>
+                  <th>Kelas (C)</th>
+                  <th class="num">log P(Y | C)</th>
+                  <th class="num">log P(C)</th>
+                  <th class="num">Skor Log Total</th>
+                  <th class="num">Posterior P(C | Y)</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+            <p class="caption">
+              Keterangan: Perhitungan menggunakan Laplace smoothing (alpha = 1,0) pada 542 kata unik kosakata data latih. Kelas dengan skor log total terbesar dipilih sebagai hasil prediksi.
+            </p>
+
+            <div class="card-kicker" style="margin-top:16px;">Kata Kunci dalam Kosakata Pelatihan</div>
+            <div class="token-row" id="tokenRow"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: EVALUASI & REPUTASI -->
+      <div id="viewEval" class="d-none" style="display:flex; flex-direction:column; gap:18px;">
+        <div class="card">
+          <div class="card-kicker">Pengujian Model</div>
+          <div class="card-title">Perbandingan Kinerja pada 858 Data Uji Komentar Pendek</div>
+          <div id="evalArea">Memuat hasil evaluasi...</div>
+        </div>
+
+        <div class="card">
+          <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap;">
+            <div>
+              <div class="card-kicker">Simulasi Sistem LaQris</div>
+              <div class="card-title" style="margin-bottom:6px;">Indeks Sentimen Reputasi Merchant: <span id="repMerchName">-</span></div>
+            </div>
+            <button type="button" class="btn-link" onclick="resetMerchants()">Reset Data Simulasi</button>
+          </div>
+
+          <div class="rep-top">
+            <div>
+              <span class="rep-num" id="repScore">0,0%</span>
+              <span style="font-size:0.86rem; font-weight:700; margin-left:10px;" id="repStatusText">-</span>
+            </div>
+            <div style="font-size:0.8rem; color:#475569;" id="repCounts">-</div>
+          </div>
+
+          <div class="gauge-track"><div class="gauge-pin" id="repPin" style="left:50%;"></div></div>
+          <div class="gauge-labels">
+            <span>0% (Berisiko Tinggi &lt; 45%)</span>
+            <span>45% (Perlu Peninjauan)</span>
+            <span>75% (Terpercaya ≥ 75%) — 100%</span>
+          </div>
+          <p class="caption" style="margin-top:0; margin-bottom:14px;">
+            Rumus: Indeks Sentimen = (n_positif + 0,5 × n_netral) / n_total × 100%. Indeks ini merupakan salah satu sinyal pendukung evaluasi reputasi merchant, bukan penentu tunggal keputusan sistem.
+          </p>
+
+          <table class="tbl" id="tblHistory">
+            <thead>
+              <tr><th>Ulasan Pengguna</th><th style="width:110px;">Prediksi</th><th class="num" style="width:95px;">Posterior</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    let activeModel = 'tfidf';
+    let merchants = [];
+    let metricsData = null;
+    let currentActual = null;
+    let currentSampleId = null;
+
+    const PRESETS = {
+      pos: "Transaksi QRIS lancar jaya, nama merchant sesuai dengan plang toko dan kasir ramah.",
+      neg: "Hati-hati stiker QRIS di kasir ditempel stiker palsu, nama penerima beda jauh!",
+      neu: "Tadi sudah scan tapi saya lupa lihat detail konfirmasi pembayarannya, tolong dicek ya.",
+      hard: "Mantap, nama merchant di layar cocok dengan plang Bakso Pak Kumis.",
+    };
+
+    const SENT_ID = { POSITIVE: 'POSITIF', NEUTRAL: 'NETRAL', NEGATIVE: 'NEGATIF' };
+    const SENT_CLR = { POSITIVE: '#16a34a', NEUTRAL: '#b45309', NEGATIVE: '#dc2626' };
+
+    const fmtPct = (v) => `${Number(v).toFixed(2).replace('.', ',')}%`;
+    const fmtPct1 = (v) => `${Number(v).toFixed(1).replace('.', ',')}%`;
+    const fmtNum = (v) => Number(v).toFixed(4).replace('.', ',');
+
+    function esc(s) {
+      return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    }
+
+    async function init() {
+      const [mRes, merRes] = await Promise.all([fetch('/api/metrics'), fetch('/api/merchants')]);
+      metricsData = await mRes.json();
+      merchants = await merRes.json();
+
+      document.getElementById('topStats').textContent =
+        `${metricsData.train_count.toLocaleString('id-ID')} Data Latih · ${metricsData.test_count} Data Uji · ${metricsData.vocab_size} Kata Unik`;
+
+      populateMerchants();
+      syncMerchant();
+      renderEval();
+
+      const inp = document.getElementById('fbInput');
+      inp.addEventListener('input', () => {
+        document.getElementById('charCount').textContent = `${inp.value.length} karakter`;
+        currentActual = null;
+        currentSampleId = null;
+      });
+    }
+
+    function populateMerchants(keepId) {
+      const sel = document.getElementById('merchantSelect');
+      const prev = keepId || sel.value || merchants[0].id;
+      sel.innerHTML = merchants.map(m => `<option value="${m.id}">${esc(m.name)}</option>`).join('');
+      sel.value = prev;
+    }
+
+    function syncMerchant() {
+      const selId = document.getElementById('merchantSelect').value;
+      const m = merchants.find(x => x.id === selId) || merchants[0];
+      if (!m) return;
+      document.getElementById('lblNmid').textContent = m.nmid;
+      document.getElementById('lblCity').textContent = m.city.toUpperCase();
+      document.getElementById('repMerchName').textContent = m.name;
+      document.getElementById('repScore').textContent = fmtPct1(m.index_score);
+      document.getElementById('repScore').style.color = m.level === 'safe' ? '#16a34a' : (m.level === 'warn' ? '#b45309' : '#dc2626');
+      document.getElementById('repStatusText').textContent = m.status;
+      document.getElementById('repStatusText').style.color = m.level === 'safe' ? '#16a34a' : (m.level === 'warn' ? '#b45309' : '#dc2626');
+      document.getElementById('repCounts').textContent =
+        `Total ${m.total} ulasan (${m.positive} positif, ${m.neutral} netral, ${m.negative} negatif)`;
+      document.getElementById('repPin').style.left = `${Math.max(1.5, Math.min(98.5, m.index_score))}%`;
+
+      document.querySelector('#tblHistory tbody').innerHTML = m.feedbacks.map(f => `
+        <tr>
+          <td>${esc(f.text)}</td>
+          <td style="font-weight:700; color:${SENT_CLR[f.sentiment]};">${SENT_ID[f.sentiment] || f.sentiment}</td>
+          <td class="num">${fmtPct1(f.confidence)}</td>
+        </tr>`).join('');
+    }
+
+    function showPhoneForm() {
+      document.getElementById('phoneFormSection').classList.remove('d-none');
+      document.getElementById('phoneResultSection').classList.add('d-none');
+      document.getElementById('phoneTitle').textContent = 'Berikan Feedback';
+    }
+
+    function clearInput() {
+      const inp = document.getElementById('fbInput');
+      inp.value = '';
+      document.getElementById('charCount').textContent = '0 karakter';
+      currentActual = null;
+      currentSampleId = null;
+      inp.focus();
+    }
+
+    function switchTab(tab) {
+      document.getElementById('tabResult').classList.toggle('active', tab === 'result');
+      document.getElementById('tabEval').classList.toggle('active', tab === 'eval');
+      document.getElementById('viewResult').classList.toggle('d-none', tab !== 'result');
+      document.getElementById('viewEval').classList.toggle('d-none', tab !== 'eval');
+    }
+
+    function setModel(model) {
+      activeModel = model;
+      document.getElementById('btnModelTfidf').classList.toggle('active', model === 'tfidf');
+      document.getElementById('btnModelBow').classList.toggle('active', model === 'bow');
+      document.getElementById('phoneModelLabel').textContent = model === 'tfidf' ? 'TF-IDF + Naive Bayes' : 'BoW + Naive Bayes';
+      if (document.getElementById('fbInput').value.trim() && !document.getElementById('resultContent').classList.contains('d-none')) {
+        handleSubmit(false);
+      }
+    }
+
+    function usePreset(key) {
+      showPhoneForm();
+      const inp = document.getElementById('fbInput');
+      inp.value = PRESETS[key];
+      document.getElementById('charCount').textContent = `${inp.value.length} karakter`;
+      if (key === 'hard') {
+        currentActual = 'POSITIVE';
+        currentSampleId = 'Kasus Uji Unigram';
+      } else {
+        currentActual = null;
+        currentSampleId = 'Contoh Skenario';
+      }
+      handleSubmit(false);
+    }
+
+    async function loadRandomTestSample() {
+      showPhoneForm();
+      const res = await fetch('/api/sample');
+      const s = await res.json();
+      const inp = document.getElementById('fbInput');
+      inp.value = s.text;
+      document.getElementById('charCount').textContent = `${s.text.length} karakter`;
+      currentActual = s.actual;
+      currentSampleId = s.id;
+      handleSubmit(false);
+    }
+
+    async function handleSubmit(allowRecord) {
+      const text = document.getElementById('fbInput').value.trim();
+      if (!text || text.length < 3) {
+        alert('Silakan masukkan ulasan pengguna QRIS terlebih dahulu (minimal 3 karakter).');
+        return;
+      }
+      const btn = document.getElementById('btnSubmit');
+      btn.disabled = true;
+      btn.textContent = 'Memproses...';
+
+      const merchantId = document.getElementById('merchantSelect').value;
+      const shouldRecord = (allowRecord === false) ? false : document.getElementById('chkRecord').checked;
+
+      try {
+        const res = await fetch('/api/predict', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ text, model: activeModel, merchant_id: merchantId, record: shouldRecord }),
+        });
+        const data = await res.json();
+        switchTab('result');
+        renderResult(data, shouldRecord);
+
+        if (data.merchant_after) {
+          const idx = merchants.findIndex(m => m.id === data.merchant_after.id);
+          if (idx >= 0) merchants[idx] = data.merchant_after;
+          syncMerchant();
+        }
+        if (shouldRecord) {
+          renderPhoneResult(data);
+        }
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Kirim Feedback';
+      }
+    }
+
+    function renderPhoneResult(data) {
+      const a = data.active;
+      const mb = data.merchant_before;
+      const ma = data.merchant_after;
+
+      document.getElementById('phoneFormSection').classList.add('d-none');
+      document.getElementById('phoneResultSection').classList.remove('d-none');
+      document.getElementById('phoneTitle').textContent = 'Hasil Analisis';
+
+      document.getElementById('pResModel').textContent = data.active_model === 'tfidf' ? 'TF-IDF + MNB' : 'BoW + MNB';
+      const ps = document.getElementById('pResSent');
+      ps.textContent = `${SENT_ID[a.prediction]} (${a.prediction})`;
+      ps.className = `receipt-val ${a.prediction === 'POSITIVE' ? 'val-safe' : (a.prediction === 'NEUTRAL' ? 'val-warn' : 'val-danger')}`;
+      document.getElementById('pResProb').textContent = fmtPct(a.confidence);
+      document.getElementById('pResTokens').textContent = `${a.matched_tokens} fitur unik (${data.steps.filtered_tokens.length} token)`;
+
+      if (mb && ma) {
+        document.getElementById('pResMerch').textContent = ma.name;
+        document.getElementById('pResPrev').textContent = fmtPct1(mb.index_score);
+        const pn = document.getElementById('pResNew');
+        pn.textContent = fmtPct1(ma.index_score);
+        pn.className = `receipt-val val-${ma.level}`;
+        const st = document.getElementById('pResStatus');
+        st.textContent = ma.status;
+        st.className = `receipt-val val-${ma.level}`;
+      }
+    }
+
+    function renderProbBars(elId, probs) {
+      const order = ['POSITIVE', 'NEUTRAL', 'NEGATIVE'];
+      document.getElementById(elId).innerHTML = order.map(c => {
+        const v = probs[c] || 0;
+        return `
+          <div class="bar-row">
+            <div class="bar-meta"><span>${SENT_ID[c]} (${c})</span><span>${fmtPct(v)}</span></div>
+            <div class="bar-track"><div class="bar-fill bg-${c}" style="width:${Math.max(v, 0.5)}%"></div></div>
+          </div>`;
+      }).join('');
+    }
+
+    function renderResult(data, recorded) {
+      document.getElementById('emptyState').classList.add('d-none');
+      document.getElementById('resultContent').classList.remove('d-none');
+      document.getElementById('traceEmpty').classList.add('d-none');
+      document.getElementById('traceContent').classList.remove('d-none');
+
+      const a = data.active;
+      const modelName = data.active_model === 'tfidf' ? 'TF-IDF + Multinomial Naive Bayes' : 'Bag of Words + Multinomial Naive Bayes';
+      document.getElementById('verdictModelLabel').textContent = `Prediksi Model Aktif (${modelName})`;
+      const vl = document.getElementById('verdictLabel');
+      vl.textContent = `${SENT_ID[a.prediction]} (${a.prediction})`;
+      vl.style.color = SENT_CLR[a.prediction];
+      document.getElementById('verdictProb').textContent = fmtPct(a.confidence);
+      document.getElementById('verdictSub').textContent = recorded
+        ? 'Feedback telah dicatat ke riwayat simulasi reputasi merchant.'
+        : 'Mode pratinjau: prediksi ditampilkan tanpa mengubah riwayat merchant.';
+
+      const an = document.getElementById('actualNote');
+      if (currentActual) {
+        const cocok = (a.prediction === currentActual) ? 'sesuai dengan label aktual' : 'berbeda dari label aktual';
+        an.classList.remove('d-none');
+        an.innerHTML = `<strong>${esc(currentSampleId)}:</strong> Label aktual adalah <strong>${SENT_ID[currentActual]} (${currentActual})</strong>. Hasil prediksi model aktif <strong>${cocok}</strong>.`;
+      } else {
+        an.classList.add('d-none');
+      }
+
+      document.getElementById('headTfidf').classList.toggle('is-active', data.active_model === 'tfidf');
+      document.getElementById('headBow').classList.toggle('is-active', data.active_model === 'bow');
+      const tt = document.getElementById('tagTfidf');
+      tt.textContent = SENT_ID[data.tfidf.prediction];
+      tt.style.color = SENT_CLR[data.tfidf.prediction];
+      const tb = document.getElementById('tagBow');
+      tb.textContent = SENT_ID[data.bow.prediction];
+      tb.style.color = SENT_CLR[data.bow.prediction];
+
+      renderProbBars('barsTfidf', data.tfidf.probabilities);
+      renderProbBars('barsBow', data.bow.probabilities);
+
+      const topWords = a.top_tokens.slice(0, 3).map(t => `"${t.token}"`).join(', ');
+      const agree = data.tfidf.prediction === data.bow.prediction
+        ? 'Kedua metode ekstraksi fitur (TF-IDF dan BoW) memberikan keputusan kelas yang sama.'
+        : `Terdapat perbedaan keputusan: TF-IDF memprediksi ${SENT_ID[data.tfidf.prediction]}, sedangkan BoW memprediksi ${SENT_ID[data.bow.prediction]}.`;
+      document.getElementById('summarySentence').innerHTML =
+        `<strong>Interpretasi:</strong> Model ${modelName} mengelompokkan ulasan ini ke kelas <strong>${SENT_ID[a.prediction]}</strong> dengan probabilitas posterior <strong>${fmtPct(a.confidence)}</strong>` +
+        (topWords ? `, dipengaruhi terutama oleh kata ${topWords}. ` : '. ') + agree;
+
+      // Preprocessing table
+      const st = data.steps;
+      document.querySelector('#tblPreproc tbody').innerHTML = `
+        <tr><td>Teks Asli</td><td>${esc(st.raw)}</td></tr>
+        <tr><td>Case Folding &amp; Cleaning</td><td>${esc(st.cleaning || '-')}</td></tr>
+        <tr><td>Tokenisasi</td><td>${st.tokens.length} token: ${esc(st.tokens.slice(0, 14).join(', '))}${st.tokens.length > 14 ? ', ...' : ''}</td></tr>
+        <tr class="row-active"><td>Stopword Removal</td><td>${st.filtered_tokens.length} token tersisa: ${esc(st.final_text || '-')}</td></tr>
+      `;
+
+      // Bayes trace table
+      const ordered = ['NEGATIVE', 'NEUTRAL', 'POSITIVE'].map(c => a.trace.find(x => x.class === c)).filter(Boolean);
+      document.querySelector('#tblBayes tbody').innerHTML = ordered.map(r => `
+        <tr class="${r.class === a.prediction ? 'row-active' : ''}">
+          <td>${SENT_ID[r.class]} (${r.class})</td>
+          <td class="num">${fmtNum(r.log_likelihood)}</td>
+          <td class="num">${fmtNum(r.log_prior)}</td>
+          <td class="num">${fmtNum(r.joint_log)}</td>
+          <td class="num">${fmtPct(r.posterior_pct)}</td>
+        </tr>`).join('');
+
+      // Token chips (minimal monochrome)
+      const tr = document.getElementById('tokenRow');
+      if (a.top_tokens.length === 0) {
+        tr.innerHTML = '<span class="caption" style="margin-top:0;">Tidak ada kata yang cocok dengan kosakata data latih.</span>';
+      } else {
+        tr.innerHTML = a.top_tokens.map(t => `<span class="token-item">${esc(t.token)} <span>· dominan ${SENT_ID[t.dominant_class]}</span></span>`).join('');
+      }
+    }
+
+    function cmHtml(block, rgb) {
+      const cm = block.confusion_matrix;
+      const lbls = ['POS', 'NEU', 'NEG'];
+      let h = `<table class="cm-tbl"><tr><th></th>${lbls.map(l => `<th>Pred ${l}</th>`).join('')}</tr>`;
+      for (let i = 0; i < 3; i++) {
+        h += `<tr><th>Akt ${lbls[i]}</th>`;
+        for (let j = 0; j < 3; j++) {
+          const v = cm[i][j];
+          const a = Math.max(0.06, Math.min(0.9, v / 286));
+          h += `<td class="cell" style="background:rgba(${rgb},${a.toFixed(2)}); color:${a > 0.5 ? '#ffffff' : '#0f172a'};">${v}</td>`;
+        }
+        h += `</tr>`;
+      }
+      return h + `</table>`;
+    }
+
+    function renderEval() {
+      const b = metricsData.bow, t = metricsData.tfidf;
+      document.getElementById('evalArea').innerHTML = `
+        <table class="tbl">
+          <thead>
+            <tr><th>Metrik Evaluasi</th><th class="num">BoW + MNB</th><th class="num">TF-IDF + MNB</th></tr>
+          </thead>
+          <tbody>
+            <tr class="row-active"><td>Accuracy (Data Uji 858 Sampel)</td><td class="num">${fmtPct(b.accuracy*100)} (${b.correct}/858)</td><td class="num">${fmtPct(t.accuracy*100)} (${t.correct}/858)</td></tr>
+            <tr><td>Macro Precision</td><td class="num">${fmtNum(b.macro_precision)}</td><td class="num">${fmtNum(t.macro_precision)}</td></tr>
+            <tr><td>Macro Recall</td><td class="num">${fmtNum(b.macro_recall)}</td><td class="num">${fmtNum(t.macro_recall)}</td></tr>
+            <tr><td>Macro F1-Score</td><td class="num">${fmtNum(b.macro_f1)}</td><td class="num">${fmtNum(t.macro_f1)}</td></tr>
+            <tr><td>5-Fold Stratified CV F1 (Data Latih)</td><td class="num">${fmtNum(b.cv_f1)}</td><td class="num">${fmtNum(t.cv_f1)}</td></tr>
+          </tbody>
+        </table>
+        <div class="cm-grid">
+          <div>
+            <div class="card-kicker">Confusion Matrix — TF-IDF + MNB (${fmtPct(t.accuracy*100)})</div>
+            ${cmHtml(t, '2,132,199')}
+          </div>
+          <div>
+            <div class="card-kicker">Confusion Matrix — BoW + MNB (${fmtPct(b.accuracy*100)})</div>
+            ${cmHtml(b, '15,23,42')}
+          </div>
+        </div>
+        <p class="caption">
+          Keterangan: Perbedaan akurasi TF-IDF (82,05%) dan BoW (81,12%) disebabkan penurunan bobot kata umum oleh IDF sehingga kelas POSITIF lebih mudah dikenali.
+        </p>`;
+    }
+
+    async function resetMerchants() {
+      const res = await fetch('/api/merchants/reset', { method: 'POST' });
+      merchants = await res.json();
+      syncMerchant();
+      showPhoneForm();
+    }
+
+    init();
+  </script>
+</body>
+</html>
